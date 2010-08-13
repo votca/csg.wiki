@@ -1,0 +1,58 @@
+#summary guidelines to compile under AIX
+#labels Installation
+
+Here are some guidelines to compile under AIX
+
+== Getting buildutil ==
+
+Getting the buildutil from hg
+{{{
+cd $HOME
+mkdir -p votca/src
+cd votca/src
+hg clone http://hg.votca.org/buildutil
+ln -s buildutil/build.sh build
+}}}
+
+== Create confmakeinst ==
+Now we create a script called `confmakeinst`, which sets some AIX specific variables and builds votca
+{{{
+#! /bin/sh -ex
+
+export CC="xlc_r -q64"
+export CXX="xlC_r -q64"
+export F77="xlf_r -q64"
+export MPICC="mpcc_r -q64"
+export AR="ar -X64"
+
+export OBJECT_MODE=64
+export FFLAGS="-O3 -qtune=pwr6"
+export CFLAGS="-O0 -qcpluscmt -qtune=pwr6"
+export CXXFLAGS="-O0 -qtune=pwr6 -g"
+export LDFLAGS="-g"
+
+module load fftw
+export FFTW_CFLAGS="-I$FFTW_HOME/include"
+export FFTW_LIBS="-L$FFTW_HOME/lib -lfftw3"
+
+module load gsl
+export GSL_CFLAGS="$GSL_CFLAGS"
+export GSL_LIBS="$GSL_LDFLAGS -lgslcblas"
+
+export EXPAT_CFLAGS="-I/opt/freeware/include"
+export EXPAT_LIBS="-L/opt/freeware/lib -lexpat"
+
+source $HOME/gmx/bin/GMXRC
+
+./build -du --prefix $HOME/votca --conf-opts "--disable-shared" "$@"
+}}}
+
+The `-O0` in `CXXFLAGS` and `--disable-shared` as `--conf-opts` is important, due to the fact that `xlC` is not capable to compile boost template stuff. In some cases you will have to change the `XXX_CFLAGS` and `XXX_LIBS` variables, please refer to your supercomputer documentation.
+
+== Do it ==
+Everything is ready to compile:
+{{{
+chmod 755 confmakeinst
+./confmakeinst -c tools csg
+}}}
+In this example we compile tools and csg and do a clean out (`-c` option) before.
