@@ -1,0 +1,89 @@
+#summary guidelines to download the votca
+#labels Installation
+= For the impatient =
+
+Let the buildutil do all the work. At first time:
+{{{
+prefix=YOUR_VOTCA_PATH_HERE 
+mkdir -p $prefix/src
+cd $prefix/src
+wget http://votca.googlecode.com/hg/build.sh
+chmod +x build.sh
+./build.sh --prefix $prefix tools csg
+}}}
+
+Later on:
+{{{
+cd $prefix/src
+./build.sh -u tools csg
+}}}
+
+= Download options =
+There are two possibilities to download the code. As tarballs or using mercurial. We encourage you to use the buildutil since it simplifies updating your copy of VOTCA in case of bug fixes.
+
+= Downloading source tarballs =
+
+Tarballs can be found at: http://code.google.com/p/votca/downloads/list
+
+Changelog can be found [Changelog here].
+
+== Using the buildutil ==
+The buildutil can also download the tarballs for you. For example to download and build of tools version 1.0_rc2 is done by:
+{{{
+build.sh --release 1.0_rc2 tools
+}}}
+
+= Downloading source files from mercurial =
+
+To upload source files from the repository first create a folder where the files will be
+{{{
+mkdir votca_src
+}}}
+
+Then checkout the following libraries, depending on your needs: 
+  * tools - code shared by the rest of the programs and libraries
+{{{
+hg clone https://tools.votca.googlecode.com/hg tools
+}}}
+  * csg - coarse-graining engine
+{{{
+hg clone https://csg.votca.googlecode.com/hg csg
+}}}
+  * votca tutorials
+{{{
+hg clone https://tutorials.votca.googlecode.com/hg tutorials
+}}}
+
+Now you are ready to [compiling] and install the code. Please check the [dependencies].
+
+== Using buildutil ==
+The buildutil can also checkout and build all sources for you. For example to just checkout (and not build) tools and csg, you do:
+{{{
+build.sh --no-configure tools csg
+}}}
+
+= Votca buildutil =
+The buildutil helps to setup all flags for compiling the code and keeping it up to date. This is the easiest way to build VOTCA.
+
+Get the latest version of [http://code.google.com/p/votca/source/browse/ votca build util] [http://votca.googlecode.com/hg/build.sh Download]. The build.sh should be placed in the source folder of votca.
+
+For details refer to the help of this script
+{{{
+./build.sh --help
+}}}
+
+
+== Getting buildutil ==
+
+Getting the buildutil for hg
+{{{
+mkdir votca_src
+cd votca_src
+hg clone https://votca.googlecode.com/hg/ buildutil
+ln -s buildutil/build.sh build.sh
+}}}
+
+Normal compile with update from repositories
+{{{
+./build.sh -u tools csg
+}}}
