@@ -42,9 +42,11 @@ export GSL_LIBS="$GSL_LDFLAGS -lgslcblas"
 export EXPAT_CFLAGS="-I/opt/freeware/include"
 export EXPAT_LIBS="-L/opt/freeware/lib -lexpat"
 
+export VOTCA_TOOLS_CFLAGS="-I$HOME/votca/include -I$HOME/votca/include/votca"
+
 source $HOME/gmx/bin/GMXRC
 
-./build -du --prefix $HOME/votca --conf-opts "--disable-shared" "$@"
+./build -du --prefix $HOME/votca --conf-opts "--enable-votca-boost --disable-shared" "$@"
 }}}
 
 The `-O0` in `CXXFLAGS` and `--disable-shared` as `--conf-opts` is important, due to the fact that `xlC` is not capable to compile boost template stuff. In some cases you will have to change the `XXX_CFLAGS` and `XXX_LIBS` variables, please refer to your supercomputer documentation.
