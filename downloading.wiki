@@ -25,7 +25,7 @@ There are two possibilities to download the code. As tarballs or using mercurial
 
 Tarballs can be found at: http://code.google.com/p/votca/downloads/list
 
-Changelog can be found [Changelog here].
+Changelog can be found [http://www.votca.org/changelog here].
 
 == Using the buildutil ==
 The buildutil can also download the tarballs for you. For example to download and build of tools version 1.0_rc2 is done by:
