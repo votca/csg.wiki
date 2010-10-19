@@ -10,6 +10,7 @@
    * [http://code.google.com/p/votca/source/browse/?repo=tools VOTCA Tools]
    * [http://code.google.com/p/votca/source/browse/?repo=csg VOTCA CSG]
    * [http://code.google.com/p/votca/source/browse/?repo=csgapps VOTCA CSG]
+   * [http://code.google.com/p/votca/source/browse/?repo=tutorials Tutorials]
  * [http://code.google.com/p/votca/updates/list Changes]
    * [http://code.google.com/p/votca/source/list?repo=tools VOTCA Tools] ([http://code.google.com/p/votca/source/list?repo=tools&r=stable stable])
    * [http://code.google.com/p/votca/source/list?repo=csg VOTCA CSG] ([http://code.google.com/p/votca/source/list?repo=csg&r=stable stable])
