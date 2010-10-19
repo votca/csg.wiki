@@ -54,7 +54,7 @@ hg clone https://csg.votca.googlecode.com/hg csg
 hg clone https://tutorials.votca.googlecode.com/hg tutorials
 }}}
 
-Now you are ready to [compiling] and install the code. Please check the [dependencies].
+Now you are ready to [compiling] and install the code. Please check the [Dependencies].
 
 == Using buildutil ==
 The buildutil can also checkout and build all sources for you. For example to just checkout (and not build) tools and csg, you do:
