@@ -1,0 +1,55 @@
+#summary Build Dependencies of different VOTCA modules
+#labels Installation
+
+= Introduction =
+
+VOTCA is spitted into different modules, see RepostoryStructure
+
+= Dependencies =
+To compile VOTCA modules, you need the header files of all packages below, i.e. the *-dev* packages on Debian/Ubuntu or the *-devel* packages on OpenSuse/Fedora.
+
+== VOTCA Tools ==
+VOTCA Tools contains the basic VOTCA classes.
+
+Dependencies:
+  * [http://pkg-config.freedesktop.org pkg-config]
+  * [http://www.fftw.org fftw3]
+  * [http://www.gnu.org/software/gsl gsl]
+  * [http://www.boost.org boost]
+  * [http://expat.sourceforge.net expat]
+
+Notes:
+ * You can compile VOTCA tools without gsl, but this will lead to *reduced functionality*, i.e. csg_resample, csg_fmatch from VOTCA csg will *NOT* work.
+ * You can compile VOTCA tools without fftw3, but this will lead to *reduced functionality*, i.e. csg_boltzmann from VOTCA csg will not be able to calculate correlations.
+ * VOTCA tools comes with a built-in replacement for boost in case your system does not provide it, enable it by added ``--enable-votca-boost`` to the configure options. *NOT* recommended for security reasons. 
+ * VOTCA tools comes with a built-in replacement for expat in case your system does not provide it, enable it by added ``--enable-votca-expat`` to the configure options. *NOT* recommended for security reasons.
+
+== VOTCA CSG ==
+VOTCA CSG the VOTCA coarse-graining engine incl. the iterative framework.
+Dependencies:
+  * [http://pkg-config.freedesktop.org pkg-config]
+  * VOTCA Tools (see above)
+  * libgmx from the [http://www.gromacs.org GroMaCS] Package
+
+Notes:
+ * You can compile VOTCA CSG without libgmx, but this will lead to *reduced functionality*, i.e. program from VOTCA csg will not be able to read gromacs file formats.
+
+Other runtime dependencies used by the iterative framework:
+  * bash
+  * sed 
+  * awk
+  * octave or matlab (for imc)
+  * perl
+  * [http://www.gromacs.org GroMaCS], [http://www.espressomd.org ESPResSo] or [http://lammps.sandia.gov LAMMPS] as sampling engine
+ 
+
+== VOTCA CSG Applications ==
+These are simple VOTCA applications based on csg. 
+Dependencies:
+  * [http://pkg-config.freedesktop.org pkg-config]
+  * VOTCA CSG (see above)
+
+
+== Optional Dependencies ==
+  * [http://www.doxygen.org Doxygen] for source code documentation, run `make html` in main directory
+  * [http://txt2tags.sourceforge.net txt2tags] to create the ChangeLog files
