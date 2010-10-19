@@ -1,3 +1,6 @@
+#summary Sidebar for source pages
+
+
  * [RepositoryStructure Repository Structure]
  * Checkout
    * [http://code.google.com/p/votca/source/checkout VOTCA Builtutil]
