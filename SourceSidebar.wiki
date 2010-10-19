@@ -1,4 +1,6 @@
 #summary Sidebar for source pages
+
+
  * [RepositoryStructure Repository Structure]
  * Checkout
    * [http://code.google.com/p/votca/source/checkout VOTCA Builtutil]
@@ -9,7 +11,7 @@
  * Browse
    * [http://code.google.com/p/votca/source/browse/?repo=tools VOTCA Tools]
    * [http://code.google.com/p/votca/source/browse/?repo=csg VOTCA CSG]
-   * [http://code.google.com/p/votca/source/browse/?repo=csgapps VOTCA CSG]
+   * [http://code.google.com/p/votca/source/browse/?repo=csgapps VOTCA CSG Applications]
    * [http://code.google.com/p/votca/source/browse/?repo=tutorials Tutorials]
  * [http://code.google.com/p/votca/updates/list Changes]
    * [http://code.google.com/p/votca/source/list?repo=tools VOTCA Tools] ([http://code.google.com/p/votca/source/list?repo=tools&r=stable stable])
