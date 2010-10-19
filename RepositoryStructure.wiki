@@ -1,4 +1,4 @@
-#summary Information on where to find what in the subversion repository.
+#summary Information on where to find what in the different mercurial repositories.
 #sidebar SourceSidebar
 
 VOTCA consists of different modules. Each of these modules has an own mercurial repository containing individual tags and branches folders. The different modules are separated in this way due to the fact that they have individual development cycles. Current modules are:
