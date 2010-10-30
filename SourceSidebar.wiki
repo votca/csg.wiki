@@ -2,7 +2,7 @@
 
 
  * [RepositoryStructure Repository Structure]
- * Checkout
+ * CheckOut
    * [http://code.google.com/p/votca/source/checkout VOTCA Builtutil]
    * [http://code.google.com/p/votca/source/checkout?repo=tools VOTCA Tools]
    * [http://code.google.com/p/votca/source/checkout?repo=csg VOTCA CSG]
