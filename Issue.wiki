@@ -1,7 +1,8 @@
 #summary Issue Tracking page
 
 Open Issues:
-  * [http://code.google.com/p/votca/issues/list?q=Component%3DCsg+Component%3DCsg-Scripts Csg]
+  * [http://code.google.com/p/votca/issues/list?q=Component%3DCsg Csg]
+  * [http://code.google.com/p/votca/issues/list?q=Component%3DCsg-Scripts Csg-Scripts]
   * [http://code.google.com/p/votca/issues/list?q=Component%3DTools Tools]
   * [http://code.google.com/p/votca/issues/list?q=Component%3DDocs Documentation]
   * [http://code.google.com/p/votca/issues/list?q=Component%3DBuild Build-System]
