@@ -11,4 +11,4 @@ by Component:
   * [http://code.google.com/p/votca/issues/list?q=Component%3DDocs Documentation]
   * [http://code.google.com/p/votca/issues/list?q=Component%3DBuild Build-System]
   * [http://code.google.com/p/votca/issues/list?q=Component%3DTestsuite Testsuite]
-  * [http://code.google.com/p/votca/issues/list?q=Component%3DUnknown Unclassified]
+  * [http://code.google.com/p/votca/issues/list?q=-Component Unclassified]
