@@ -17,12 +17,16 @@ Dependencies:
   * [http://www.gnu.org/software/gsl gsl]
   * [http://www.boost.org boost]
   * [http://expat.sourceforge.net expat]
+  * [http://www.txt2tags.org txt2tags]
+  * [http://www.doxygen.org doxygen]
 
 Notes:
  * You can compile VOTCA tools without gsl, but this will lead to *reduced functionality*, i.e. csg_resample, csg_fmatch from VOTCA csg will *NOT* work.
  * You can compile VOTCA tools without fftw3, but this will lead to *reduced functionality*, i.e. csg_boltzmann from VOTCA csg will not be able to calculate correlations.
  * VOTCA tools comes with a built-in replacement for boost in case your system does not provide it, enable it by added ``--enable-votca-boost`` to the configure options. *NOT* recommended for security reasons. 
  * VOTCA tools comes with a built-in replacement for expat in case your system does not provide it, enable it by added ``--enable-votca-expat`` to the configure options. *NOT* recommended for security reasons.
+ * txt2tags is only necessary for manpages, disable them with ``--without-txt2tags``
+ * dxygen is only necessary for html documentation,  which can alse be found [http://doc.votca.org here]
 
 == VOTCA CSG ==
 VOTCA CSG the VOTCA coarse-graining engine incl. the iterative framework.
