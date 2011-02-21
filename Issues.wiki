@@ -2,7 +2,7 @@
 
 Open Issues:
   * *[http://code.google.com/p/votca/issues/list All]*
-  * [http://code.google.com/p/votca/issues/list?q=Milestone%3DRelease1.1 Till the next release]
+  * [http://code.google.com/p/votca/issues/list?q=Milestone%3DRelease1.2 Till the next release]
 
 by Component:
   * [http://code.google.com/p/votca/issues/list?q=Component%3DCsg+OR+Component%3DCsg-Scripts Csg]
