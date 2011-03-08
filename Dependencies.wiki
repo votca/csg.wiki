@@ -52,8 +52,3 @@ These are simple VOTCA applications based on csg.
 Dependencies:
   * [http://pkg-config.freedesktop.org pkg-config]
   * VOTCA CSG (see above)
-
-
-== Optional Dependencies ==
-  * [http://www.doxygen.org Doxygen] for source code documentation, run `make html` in main directory
-  * [http://txt2tags.sourceforge.net txt2tags] to create the [http://www.votca.org/changelog ChangeLogs].
