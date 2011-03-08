@@ -3,7 +3,7 @@
 
 = Introduction =
 
-VOTCA is spitted into different modules, see RepostoryStructure
+VOTCA is spitted into different modules, see RepositoryStructure
 
 = Dependencies =
 To compile VOTCA modules, you need the header files of all packages below, i.e. the *-dev* packages on Debian/Ubuntu or the *-devel* packages on OpenSuse/Fedora.
