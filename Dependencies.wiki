@@ -6,7 +6,7 @@
 VOTCA is spitted into different modules, see RepositoryStructure
 
 = Dependencies =
-To compile VOTCA modules, you need the header files of all packages below, i.e. the *-dev* packages on Debian/Ubuntu or the *-devel* packages on OpenSuse/Fedora.
+To compile VOTCA modules, you need the header files of all packages below, i.e. the *-dev* packages on Debian/Ubuntu or the *-devel* packages on !OpenSuse/Fedora.
 
 == VOTCA Tools ==
 VOTCA Tools contains the basic VOTCA classes.
