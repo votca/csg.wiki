@@ -25,7 +25,7 @@ Notes:
  * sqlite3 is only needed for the charge transport modules, it can be disabled by adding ``-DWITH_SQLITE3=NO``
  * You can compile VOTCA tools without gsl, but this will lead to *reduced functionality*, i.e. csg_resample, csg_fmatch from VOTCA csg will *NOT* work. (add ``-DWITH_GSL=NO``)
  * You can compile VOTCA tools without fftw3, but this will lead to *reduced functionality*, i.e. csg_boltzmann from VOTCA csg will not be able to calculate correlations. (add ``-DWITH_FFTW=NO``)
- * VOTCA tools comes with a built-in replacement for boost in case your system does not provide it, enable it by added ``-DEXTERNAL_BOOST=NO`` to the configure options. *NOT* recommended for security reasons. 
+ * VOTCA tools comes with a built-in replacement for boost in case your system does not provide it, enable it by added ``-DEXTERNAL_BOOST=NO`` to the build options. *NOT* recommended for security reasons. 
  * txt2tags is only necessary for manpages
  * doxygen is only necessary for html documentation, which can also be found [http://doc.votca.org here]
 
