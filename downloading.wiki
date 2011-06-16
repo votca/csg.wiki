@@ -56,12 +56,6 @@ hg clone https://tutorials.votca.googlecode.com/hg tutorials
 
 Now you are ready to [compiling] and install the code. Please check the [Dependencies].
 
-== Using buildutil ==
-The buildutil can also checkout and build all sources for you. For example to just checkout (and not build) tools and csg, you do:
-{{{
-build.sh --no-configure tools csg
-}}}
-
 = Votca buildutil =
 The buildutil helps to setup all flags for compiling the code and keeping it up to date. This is the easiest way to build VOTCA.
 
