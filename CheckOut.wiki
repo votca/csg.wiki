@@ -24,8 +24,7 @@ and build it using GNU Autotools, but remember to build VOTCA Tools first
 
 {{{
 cd tools #or csg
-./bootstrap.sh
-./configure <OPTIONS>
+cmake . <OPTIONS>
 make
 make install
 }}}
