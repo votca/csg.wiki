@@ -1,13 +1,14 @@
-#summary How to do a release
+#summary How to make a release
 #labels Installation
 
 = Introduction =
 
-This is a small guide on how to do a release.
+This is a small guide on how to make a release.
 
 = Steps =
 
  * Update CHANGELOG.t2t both in the stable and in the devel branch
+ * Checkout default branch
  * Merge stable into default if not already done
  * Checkout stable branch
  * Merge default into stable
