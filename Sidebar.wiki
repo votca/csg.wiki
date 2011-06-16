@@ -1,6 +1,6 @@
 ﻿#summary Sidebar for all pages
 
  * [http://code.google.com/p/votca/w/list Wiki]
- * [Issues Issues]
+ * [http://code.google.com/p/votca/issues/list Issues]
  * CheckOut
  * [http://doxygen.votca.googlecode.com/hg/index.html Doxygen Documentation]
