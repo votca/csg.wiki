@@ -15,4 +15,6 @@ This is a small guide on how to make a release.
  * run testsuite
  * test if manual has documentation for all xml options
  * run make_release.sh from the admin repository
+ * send email to the mailing list
+ * send email to the distribution packager
  * Increase version number in the default branch
