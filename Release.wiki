@@ -15,6 +15,10 @@ This is a small guide on how to make a release.
  * run testsuite
  * test if manual has documentation for all xml options
  * run make_release.sh from the admin repository
+ * upload tarballs and mark them 'featured'
  * send email to the mailing list
  * send email to the distribution packager
  * Increase version number in the default branch
+ * Mark old tarball 'obsolete' on googlecode
+ * Move remaining open issue to the next release
+ * Remove issue tag for the old release
