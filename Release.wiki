@@ -13,6 +13,7 @@ This is a small guide on how to make a release.
  * Checkout stable branch
  * Merge default into stable
  * run testsuite
+ * test build on AIX and Mac OS
  * test if manual has documentation for all xml options
  * run make_release.sh from the admin repository
  * upload tarballs and mark them 'featured'
