@@ -17,7 +17,7 @@ ln -s buildutil/build.sh build
 == Create confmakeinst ==
 Now we create a script called `confmakeinst`, which sets some AIX specific variables and builds votca
 {{{
-#! /bin/sh -ex
+#! /bin/sh -e
 
 export CC="xlc_r -q64"
 export CXX="xlC_r -q64"
@@ -26,27 +26,31 @@ export MPICC="mpcc_r -q64"
 export AR="ar -X64"
 
 export OBJECT_MODE=64
-export FFLAGS="-O3 -qtune=pwr6"
-export CFLAGS="-O0 -qcpluscmt -qtune=pwr6"
-export CXXFLAGS="-O0 -qtune=pwr6 -g"
+export FFLAGS="-O3 -qtune=pwr6 -qhot -qstrict"
+export CFLAGS="-O2 -qcpluscmt -qtune=pwr6 -qhot -qstrict -g"
+#-qhalt=w -qmaxerr=1"
+export CXXFLAGS="-O2 -qtune=pwr6 -qhot -qstrict -qrtti -g"
+#-qhalt=w -qmaxerr=1"
 export LDFLAGS="-g"
 
-module load fftw
-export FFTW_CFLAGS="-I$FFTW_HOME/include"
-export FFTW_LIBS="-L$FFTW_HOME/lib -lfftw3"
+module load cmake/2.8.3
+#defines FFTW_HOME
+module load fftw/3.2.2
+#defines GSL_LIBDIR and GSL_INCDIR
+module load gsl/1.14
+#defines GMXLDLIB
+. /u/system/Power/app/gromacs/gromacs-4.5.3/bin/GMXRC.bash
 
-module load gsl
-export GSL_CFLAGS="$GSL_CFLAGS"
-export GSL_LIBS="$GSL_LDFLAGS -lgslcblas"
+prefix=$HOME/votca
 
-export EXPAT_CFLAGS="-I/opt/freeware/include"
-export EXPAT_LIBS="-L/opt/freeware/lib -lexpat"
-
-export VOTCA_TOOLS_CFLAGS="-I$HOME/votca/include -I$HOME/votca/include/votca"
-
-source $HOME/gmx/bin/GMXRC
-
-./build -du --prefix $HOME/votca --conf-opts "--enable-votca-boost --disable-shared" "$@"
+./build -j9 -du --prefix $prefix \
+  -DGSL_INCLUDE_DIR="$GSL_INCDIR" -DGSL_LIBRARY="$GSL_LIBDIR/libgsl.a" -DCBLAS_LIBRARY="$GSL_LIBDIR/libgslcblas.a;/usr/lib/libm.a" \
+  -DFFTW_INCLUDE_DIR="$FFTW_HOME/include" -DFFTW_LIBRARY="$FFTW_HOME/lib/libfftw3.a" \
+  -DEXPAT_INCLUDE_DIR="/opt/freeware/include" -DEXPAT_LIBRARY="/opt/freeware/lib/libexpat.a" \
+  -DVOTCA_TOOLS_INCLUDE_DIR="$prefix/include" -DVOTCA_TOOLS_LIBRARY="$prefix/lib/libvotca_tools.so" \
+  -DVOTCA_BOOST_INCLUDE_DIR="$prefix/include/votca" -DVOTCA_BOOST_LIBRARY="$prefix/lib/libvotca_boost.so" \
+  -DGMX_D_INCLUDE_DIR="$GMXLDLIB/../include" -DGMX_D_LIBRARY="$GMXLDLIB/libgmx_d.a;/usr/local/lib/liblapack-essl_O3_qstrict.a;/usr/lib/libm.a" \
+  -DEXTERNAL_BOOST=OFF -DWITH_SQLITE3=OFF "$@"
 }}}
 
 The `-O0` in `CXXFLAGS` and `--disable-shared` as `--conf-opts` is important, due to the fact that `xlC` is not capable to compile boost template stuff. In some cases you will have to change the `XXX_CFLAGS` and `XXX_LIBS` variables, please refer to your supercomputer documentation.
