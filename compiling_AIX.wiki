@@ -53,7 +53,7 @@ prefix=$HOME/votca
   -DEXTERNAL_BOOST=OFF -DWITH_SQLITE3=OFF "$@"
 }}}
 
-The `-O0` in `CXXFLAGS` and `--disable-shared` as `--conf-opts` is important, due to the fact that `xlC` is not capable to compile boost template stuff. In some cases you will have to change the `XXX_CFLAGS` and `XXX_LIBS` variables, please refer to your supercomputer documentation.
+In most cases you will have to change the `XXX_INCLUDE_DIR` and `XXX_LIBRARY` defines in the build command line, please refer to your supercomputer documentation.
 
 == Do it ==
 Everything is ready to compile:
