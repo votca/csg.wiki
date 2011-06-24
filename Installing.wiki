@@ -1,0 +1,44 @@
+#summary How to install the votca modules
+#labels Installation,Featured
+
+= Fedora =
+{{{
+yum install votca-csg
+}}}
+in some cases you will have to add the `--enablerepo=updates-testing` option.
+
+=== !OpenSuse ===
+Activate [http://en.opensuse.org/Education_repositories Opensuse's education repository] and just install it:
+{{{
+zypper install votca-csg
+}}}
+
+= Gentoo =
+{{{
+emerge votca-csg
+}}}
+The most recent ebuilds can be found in the science overlay, which can be added by:
+{{{
+layman -a science
+}}}
+
+= Debian/Ubuntu =
+It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=621874 here].
+
+= From Source =
+Check the [http://code.google.com/p/votca/wiki/Dependencies dependencies] first.
+
+At first time:
+{{{
+prefix=YOUR_VOTCA_PATH
+mkdir -p ${prefix}/src
+cd ${prefix}/src
+wget http://votca.googlecode.com/hg/build.sh
+chmod +x build.sh
+./build.sh --prefix ${prefix} tools csg
+}}}
+Later on:
+{{{
+cd ${prefix}/src
+./build.sh --prefix ${prefix} --do-update tools csg
+}}}
