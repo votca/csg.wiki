@@ -1,4 +1,4 @@
-#summary How to install the votca modules
+#summary How to install votca modules
 #labels Installation,Featured
 
 = Fedora =
@@ -42,3 +42,6 @@ Later on:
 cd ${prefix}/src
 ./build.sh --prefix ${prefix} --do-update tools csg
 }}}
+
+== AIX ==
+See compiling_AIX  
