@@ -5,7 +5,8 @@
 
 This is a small guide on how to make a release.
 
-= Steps =
+= Major release =
+something like 1.2 - 1.3
 
  * Update CHANGELOG.t2t both in the stable and in the devel branch
  * Checkout default branch
@@ -17,9 +18,24 @@ This is a small guide on how to make a release.
  * test if manual has documentation for all xml options
  * run make_release.sh from the admin repository
  * upload tarballs and mark them 'featured'
+ * update reference file on www.votca.org
  * send email to the mailing list
  * send email to the distribution packager
  * Increase version number in the default branch
  * Mark old tarball 'obsolete' on googlecode
  * Move remaining open issue to the next release
  * Remove issue tag for the old release
+
+= Bugfix release =
+something line 1.2 -> 1.2.1
+ * Checkout stable branch
+ * Update CHANGELOG.t2t both in the stable branch
+ * run testsuite
+ * test build on AIX and Mac OS
+ * test if manual has changed and build it
+ * run make_release.sh from the admin repository
+ * upload tarballs and mark them 'featured'
+ * update reference file on www.votca.org if needed
+ * send email to the mailing list
+ * send email to the distribution packager
+ * Mark old tarball 'obsolete' on googlecode
