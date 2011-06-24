@@ -3,5 +3,5 @@
  * [http://code.google.com/p/votca/w/list Wiki]
  * [http://code.google.com/p/votca/issues/list Issues]
  * CheckOut
- * [Installation]
+ * [Installing]
  * [http://doxygen.votca.googlecode.com/hg/index.html Doxygen Documentation]
