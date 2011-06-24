@@ -20,7 +20,7 @@ hg clone https://tools.votca.googlecode.com/hg/ tools
 hg clone https://csg.votca.googlecode.com/hg/ csg
 }}}
 
-and build it using GNU Autotools, but remember to build VOTCA Tools first
+and build it using cmake, but remember to build VOTCA Tools first
 
 {{{
 cd tools #or csg
