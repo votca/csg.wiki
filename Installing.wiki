@@ -44,4 +44,4 @@ cd ${prefix}/src
 }}}
 
 == AIX ==
-See Compiling_AIX  
+See [compiling_AIX]
