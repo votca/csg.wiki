@@ -6,7 +6,7 @@
 This is a small guide on how to make a release.
 
 = Major release =
-something like 1.2 - 1.3
+something like 1.2 -> 1.3
 
  * Update CHANGELOG.t2t both in the stable and in the devel branch
  * Checkout default branch
