@@ -13,7 +13,7 @@ VOTCA Tools contains the basic VOTCA classes.
 
 Dependencies:
   * [http://pkg-config.freedesktop.org pkg-config]
-  * [http://www.fftw.org fftw3]
+  * [http://www.fftw.org fftw3] (_double precession_ build with `--enable-double`) 
   * [http://www.gnu.org/software/gsl gsl]
   * [http://www.boost.org boost]
   * [http://expat.sourceforge.net expat]
