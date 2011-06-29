@@ -12,19 +12,20 @@ To compile VOTCA modules, you need the header files of all packages below, i.e. 
 VOTCA Tools contains the basic VOTCA classes.
 
 Dependencies:
+  * [http://expat.sourceforge.net expat]
+  * [http://www.boost.org boost]
   * [http://www.fftw.org fftw3] (_double precession_ build with `--enable-double`) 
   * [http://www.gnu.org/software/gsl gsl]
-  * [http://www.boost.org boost]
-  * [http://expat.sourceforge.net expat]
-  * [http://www.txt2tags.org txt2tags]
-  * [http://www.doxygen.org doxygen]
-  * [http://www.sqlite.org/ sqlite3]
+  * [http://www.doxygen.org doxygen] (optional)
+  * [http://www.sqlite.org/ sqlite3] (optional)
+  * [http://www.txt2tags.org txt2tags] (optional)
+  * [http://pkg-config.freedesktop.org pkg-config] (or specify everything _by hand_)
 
 Notes:
- * sqlite3 is only needed for the charge transport modules, it can be disabled by adding ``-DWITH_SQLITE3=NO``
+ * VOTCA tools comes with a built-in replacement for boost in case your system does not provide it, enable it by added ``-DEXTERNAL_BOOST=NO`` to the build options. *NOT* recommended for security reasons. 
  * You can compile VOTCA tools without gsl, but this will lead to *reduced functionality*, i.e. csg_resample, csg_fmatch from VOTCA csg will *NOT* work. (add ``-DWITH_GSL=NO``)
  * You can compile VOTCA tools without fftw3, but this will lead to *reduced functionality*, i.e. csg_boltzmann from VOTCA csg will not be able to calculate correlations. (add ``-DWITH_FFTW=NO``)
- * VOTCA tools comes with a built-in replacement for boost in case your system does not provide it, enable it by added ``-DEXTERNAL_BOOST=NO`` to the build options. *NOT* recommended for security reasons. 
+ * sqlite3 is only needed for the charge transport modules, it can be disabled by adding ``-DWITH_SQLITE3=NO``
  * txt2tags is only necessary for manpages
  * doxygen is only necessary for html documentation, which can also be found [http://doc.votca.org here]
 
@@ -32,7 +33,8 @@ Notes:
 VOTCA CSG the VOTCA coarse-graining engine incl. the iterative framework.
 Dependencies:
   * VOTCA Tools (see above)
-  * libgmx from the [http://www.gromacs.org GroMaCS] Package
+  * libgmx from the [http://www.gromacs.org GroMaCS] Package (optional)
+  * [http://pkg-config.freedesktop.org pkg-config] (or specify everything _by hand_)
 
 Notes:
  * You can compile VOTCA CSG without libgmx, but this will lead to *reduced functionality*, i.e. program from VOTCA csg will not be able to read gromacs file formats.
