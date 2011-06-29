@@ -12,7 +12,6 @@ To compile VOTCA modules, you need the header files of all packages below, i.e. 
 VOTCA Tools contains the basic VOTCA classes.
 
 Dependencies:
-  * [http://pkg-config.freedesktop.org pkg-config]
   * [http://www.fftw.org fftw3] (_double precession_ build with `--enable-double`) 
   * [http://www.gnu.org/software/gsl gsl]
   * [http://www.boost.org boost]
@@ -32,7 +31,6 @@ Notes:
 == VOTCA CSG ==
 VOTCA CSG the VOTCA coarse-graining engine incl. the iterative framework.
 Dependencies:
-  * [http://pkg-config.freedesktop.org pkg-config]
   * VOTCA Tools (see above)
   * libgmx from the [http://www.gromacs.org GroMaCS] Package
 
