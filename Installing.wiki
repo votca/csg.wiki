@@ -28,16 +28,29 @@ It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.
 = From Source =
 Check the [http://code.google.com/p/votca/wiki/Dependencies dependencies] first.
 
-At first time:
+At the first time:
 {{{
-prefix=YOUR_VOTCA_PATH
+prefix=WHERE/TO/INSTALL/VOTCA
 mkdir -p ${prefix}/src
 cd ${prefix}/src
 wget http://votca.googlecode.com/hg/build.sh
 chmod +x build.sh
 ./build.sh --prefix ${prefix} tools csg
 }}}
-Later on:
+This commands will:
+ * Create a directory, where the sources are store (above `${prefix}/src`)
+ * Go there
+ * Download our build script
+ * Make the build script executable
+ * Run the build script to download all votca modules using mercurial
+
+If you don't have mercurial installed, run
+{{{
+./build.sh --prefix ${prefix} --latest tools csg
+}}}
+to download the latest tarballs instead.
+
+To update later, it is enough to run:
 {{{
 cd ${prefix}/src
 ./build.sh --prefix ${prefix} --do-update tools csg
