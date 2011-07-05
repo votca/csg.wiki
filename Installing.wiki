@@ -26,9 +26,9 @@ layman -a science
 It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=621874 here].
 
 = From Source =
-Check the [http://code.google.com/p/votca/wiki/Dependencies dependencies] first.
+Check the [http://code.google.com/p/votca/wiki/Dependencies dependencies] first. Do *NOT* download anything yourself, this done by `build.sh` below.
 
-At the first time:
+When running for the first time:
 {{{
 prefix=WHERE/TO/INSTALL/VOTCA
 mkdir -p ${prefix}/src
