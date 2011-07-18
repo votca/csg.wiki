@@ -10,7 +10,7 @@ Getting the buildutil from hg
 cd $HOME
 mkdir -p votca/src
 cd votca/src
-hg clone http://hg.votca.org/buildutil
+hg clone https://code.google.com/p/votca/ buildutil
 ln -s buildutil/build.sh build
 }}}
 
