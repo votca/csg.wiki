@@ -25,6 +25,9 @@ layman -a science
 = Debian/Ubuntu =
 It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=621874 here].
 
+= AIX =
+AIX is the IBM operating system. For details see [compiling_AIX]\
+
 = From Source =
 Check the [http://code.google.com/p/votca/wiki/Dependencies dependencies] first. Do *NOT* download anything yourself, this done by `build.sh` below.
 
@@ -55,6 +58,3 @@ To update later, it is enough to run:
 cd ${prefix}/src
 ./build.sh --prefix ${prefix} --do-update tools csg
 }}}
-
-== AIX ==
-See [compiling_AIX]
