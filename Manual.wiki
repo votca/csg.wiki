@@ -1,0 +1,29 @@
+#summary How to build/change the manual
+#labels Phase-Support
+
+= Introduction =
+The build system of the manual is bit complicated, feel free to improve it.
+
+= Building the manual =
+Install LaTeX and the TikZ package, first. Then you can do:
+{{{
+hg clone https://manual.votca.googlecode.com/hg/ manual
+cd manual
+source /path/to/votca/bin/VOTCARC.bash
+make
+}}}
+
+= Contributing a change =
+If you have not done it already, checkout the manual and go there:
+{{{
+hg clone  https://manual.votca.googlecode.com/hg/ manual
+cd manual
+}}}
+Change the important **tex** files and have a look at your changes with `hg diff`.
+
+Commit your change and create a patch out of it:
+{{{
+hg commit
+hg export -r -1 -o mychanges.patch
+}}}
+Send mychanges.patch to devs@votca.org
