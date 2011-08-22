@@ -30,7 +30,7 @@ something like 1.2 -> 1.3
 = Bugfix release =
 something line 1.2 -> 1.2.1
  * Checkout stable branch
- * Update CHANGELOG.t2t both in the stable branch
+ * Update CHANGELOG.t2t in the stable branch
  * run testsuite
  * test build on AIX and Mac OS
  * test if manual has changed and build it
