@@ -23,7 +23,7 @@ From time to time there are bugs in the stable release. These possible also need
       * `hg resolve -m file`
     * `hg commit -m "merge with stable"`
     * `hg push`
-      Contributing a change
+
 
 = Contribute a bug fix =
 
