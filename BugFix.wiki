@@ -23,12 +23,24 @@ From time to time there are bugs in the stable release. These possible also need
       * `hg resolve -m file`
     * `hg commit -m "merge with stable"`
     * `hg push`
-      
+      Contributing a change
 
+= Contribute a bug fix =
 
-= Details =
+If you have not done it already, checkout the source and go there:
 
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
+{{{
+hg clone  https://csg.votca.googlecode.com/hg/ csg
+cd csg
+}}}
+
+Fix the bug and have a look at your changes with `hg diff`.
+
+Commit your change and create a patch out of it:
+
+{{{
+hg commit
+hg export -r -1 -o mychanges.patch
+}}}
+
+Send mychanges.patch to devs@votca.org 
