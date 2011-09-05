@@ -14,7 +14,7 @@ VOTCA Tools contains the basic VOTCA classes.
 Dependencies:
   * [http://expat.sourceforge.net expat]
   * [http://www.boost.org boost]
-  * [http://www.fftw.org fftw3] (_double precession_ build with `--enable-double`) 
+  * [http://www.fftw.org fftw3] (_double precession_ build fftw with `--enable-double`) 
   * [http://www.gnu.org/software/gsl gsl]
   * [http://www.doxygen.org doxygen] (optional)
   * [http://www.sqlite.org/ sqlite3] (optional)
@@ -23,8 +23,8 @@ Dependencies:
 
 Notes:
  * VOTCA tools comes with a built-in replacement for boost in case your system does not provide it, enable it by added ``-DEXTERNAL_BOOST=NO`` to the build options. *NOT* recommended for security reasons. 
- * You can compile VOTCA tools without gsl, but this will lead to *reduced functionality*, i.e. csg_resample, csg_fmatch from VOTCA csg will *NOT* work. (add ``-DWITH_GSL=NO``)
- * You can compile VOTCA tools without fftw3, but this will lead to *reduced functionality*, i.e. csg_boltzmann from VOTCA csg will not be able to calculate correlations. (add ``-DWITH_FFTW=NO``)
+ * You can compile VOTCA tools without gsl (add ``-DWITH_GSL=NO``), but this will lead to *reduced functionality*, i.e. csg_resample does *NOT* support cubic splines and csg_fmatch from VOTCA csg will *NOT* work at all.
+ * You can compile VOTCA tools without fftw3 (add ``-DWITH_FFTW=NO``), but this will lead to *reduced functionality*, i.e. csg_boltzmann from VOTCA csg will not be able to calculate correlations. 
  * sqlite3 is only needed for the charge transport modules, it can be disabled by adding ``-DWITH_SQLITE3=NO``
  * txt2tags is only necessary for manpages
  * doxygen is only necessary for html documentation, which can also be found [http://doc.votca.org here]
