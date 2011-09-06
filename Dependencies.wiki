@@ -33,7 +33,7 @@ Notes:
 VOTCA CSG the VOTCA coarse-graining engine incl. the iterative framework.
 Dependencies:
   * VOTCA Tools (see above)
-  * libgmx from the [http://www.gromacs.org GroMaCS] Package (Version >= 4.5, optional)
+  * libgmx from the [http://www.gromacs.org GroMaCS] Package (Version >= 4.0.7, but 4.5 recommended, optional)
   * [http://pkg-config.freedesktop.org pkg-config] (or specify everything _by hand_)
 
 Notes:
