@@ -75,6 +75,7 @@ hg clone https://tools.votca.googlecode.com/hg/ tools
 {{{
 cd tools
 cmake -DCMAKE_INSTALL_PREFIX=/where/to/install .
+}}}
   # Build it
 {{{
 make
