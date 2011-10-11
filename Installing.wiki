@@ -58,3 +58,9 @@ To update later, it is enough to run:
 cd ${prefix}/src
 ./build.sh --prefix ${prefix} --do-update tools csg
 }}}
+
+== Gromacs ==
+`build.sh` can also build and install [http://www.gromacs.org gromacs] for you
+{{{
+./build.sh --prefix ${prefix} gromacs
+}}}
