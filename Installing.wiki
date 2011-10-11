@@ -26,7 +26,7 @@ layman -a science
 It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=621874 here].
 
 = AIX =
-AIX is the IBM operating system. For details see [compiling_AIX]\
+AIX is the IBM operating system. For details see [compiling_AIX]
 
 = From Source =
 Check the [http://code.google.com/p/votca/wiki/Dependencies dependencies] first. Do *NOT* download anything yourself, this done by `build.sh` below.
@@ -64,3 +64,23 @@ cd ${prefix}/src
 {{{
 ./build.sh --prefix ${prefix} gromacs
 }}}
+
+= Manual =
+Manual download and build is *not* recommended, but it can be done.
+  # Checkout the source code
+{{{
+hg clone https://tools.votca.googlecode.com/hg/ tools
+}}}
+  # Configure the source
+{{{
+cd tools
+cmake -DCMAKE_INSTALL_PREFIX=/where/to/install .
+  # Build it
+{{{
+make
+}}}
+  # Install it
+{{{
+make install
+}}}
+And now do the same thing for _csg_ by replacing _tools_ by _csg_ in the above commands.
