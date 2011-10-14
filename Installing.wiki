@@ -31,7 +31,7 @@ AIX is the IBM operating system. For details see [compiling_AIX]
 = From Source =
 Check the [http://code.google.com/p/votca/wiki/Dependencies dependencies] first. Do *NOT* download anything yourself, this done by `build.sh` below.
 
-When running for the first time:
+When running for the first time: 
 {{{
 prefix=WHERE/TO/INSTALL/VOTCA
 mkdir -p ${prefix}/src
@@ -40,6 +40,8 @@ wget http://votca.googlecode.com/hg/build.sh
 chmod +x build.sh
 ./build.sh --prefix ${prefix} tools csg
 }}}
+Replace the _WHERE/TO/INSTALL/VOTCA_ with directory where you want to install votca.
+
 This commands will:
  * Create a directory, where the sources are store (above `${prefix}/src`)
  * Go there
