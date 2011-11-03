@@ -7,7 +7,7 @@ VOTCA consists of different modules. Each of these modules has an own mercurial 
  * *tools* - contains the VOTCA tools, the basic library .
  * *csg* - contains the VOTCA coarse-graining engine incl. the iterative framework.
  * *csgapps* - contains simple VOTCA applications based on csg.
- * *tutorials* - contains simple examples for VOTCA csg.
+ * *csg-tutorials* - contains simple examples for VOTCA csg.
 
 Some modules contain different branches:
 
