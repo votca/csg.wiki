@@ -55,11 +55,27 @@ If you don't have mercurial installed, run
 }}}
 to download the latest tarballs instead.
 
+It is possible to specify path manually (replace paths as necessary - here just an example what to look for) 
+{{{
+-DGSL_INCLUDE_DIR=           ~/programs/gsl/include
+-DGSL_LIBRARY=               ~/programs/gsl/lib/libgsl.so
+-DCBLAS_LIBRARY=             ~/programs/gsl/lib/libgslcblas.so
+-DFFTW3_INCLUDE_DIR=         ~/programs/fftw/include
+-DFFTW3_LIBRARY=             ~/programs/fftw/lib/libfftw3.so
+-DGMX_INCLUDE_DIR=           ~/programs/gromacs/include
+-DGMX_LIBRARY=               ~/programs/gromacs/lib
+-DSQLITE_INCLUDE_DIR=        ~/programs/sqlite/include
+-DSQLITE_LIBRARY=            ~/programs/sqlite/lib
+}}}
+
+
+
 To update later, it is enough to run:
 {{{
 cd ${prefix}/src
 ./build.sh --prefix ${prefix} --do-update tools csg
 }}}
+
 
 == Gromacs ==
 `build.sh` can also build and install [http://www.gromacs.org gromacs] for you
