@@ -55,7 +55,8 @@ If you don't have mercurial installed, run
 }}}
 to download the latest tarballs instead.
 
-It is possible to specify path manually (replace paths as necessary - here just an example what to look for) 
+
+It is also possible to specify path manually after ./build.sh (replace paths as necessary - here just an example what to look for): 
 {{{
 -DGSL_INCLUDE_DIR=           ~/programs/gsl/include
 -DGSL_LIBRARY=               ~/programs/gsl/lib/libgsl.so
@@ -67,7 +68,6 @@ It is possible to specify path manually (replace paths as necessary - here just 
 -DSQLITE_INCLUDE_DIR=        ~/programs/sqlite/include
 -DSQLITE_LIBRARY=            ~/programs/sqlite/lib
 }}}
-
 
 
 To update later, it is enough to run:
