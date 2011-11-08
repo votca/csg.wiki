@@ -20,6 +20,8 @@ Dependencies:
   * [http://www.sqlite.org/ sqlite3] (optional)
   * [http://www.txt2tags.org txt2tags] (optional)
   * [http://pkg-config.freedesktop.org pkg-config] (or specify everything _by hand_)
+  * [http://www.netlib.org/blas/  blas]
+
 
 Notes:
  * VOTCA tools comes with a built-in replacement for boost in case your system does not provide it, enable it by added ``-DEXTERNAL_BOOST=NO`` to the build options. *NOT* recommended for security reasons. 
