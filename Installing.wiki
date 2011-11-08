@@ -83,6 +83,8 @@ cd ${prefix}/src
 ./build.sh --prefix ${prefix} gromacs
 }}}
 
+If installing gromacs manually (or using pre installed one) make sure it is installed as shared.
+
 = Manual =
 Manual download and build is *not* recommended, but it can be done.
   # Checkout the source code
