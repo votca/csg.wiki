@@ -15,13 +15,12 @@ Dependencies:
   * [http://expat.sourceforge.net expat]
   * [http://www.boost.org boost]
   * [http://www.fftw.org fftw3] (_double precession_ build fftw with `--enable-double`) 
-  * [http://www.gnu.org/software/gsl gsl]
   * [http://www.doxygen.org doxygen] (optional)
   * [http://www.sqlite.org/ sqlite3] (optional)
   * [http://www.txt2tags.org txt2tags] (optional)
   * [http://pkg-config.freedesktop.org pkg-config] (or specify everything _by hand_)
-  * [http://www.netlib.org/blas/  blas]
-
+  * [http://www.gnu.org/software/gsl gsl]
+  * [http://www.netlib.org/blas/  blas] if gsl comes without its bundled libblas version (gslcblas)
 
 Notes:
  * VOTCA tools comes with a built-in replacement for boost in case your system does not provide it, enable it by added ``-DEXTERNAL_BOOST=NO`` to the build options. *NOT* recommended for security reasons. 
