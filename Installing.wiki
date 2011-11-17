@@ -1,7 +1,7 @@
 #summary How to install votca modules
 #labels Installation,Featured
 
-Some Linux distribution provide a VOTCA package, but if your distribution is not listed below, follow the instructions under _[From Source https://code.google.com/p/votca/wiki/Installing#From_Source]_.
+Some Linux distribution provide a VOTCA package, but if your distribution is not listed below, follow the instructions under _[ https://code.google.com/p/votca/wiki/Installing#From_Source From Source]_.
 
 <wiki:toc max_depth="2" />
 = Fedora =
@@ -62,7 +62,7 @@ to download the latest tarballs instead.
 If you just want an installation with the *absolute minimum* of dependencies, add the `--minimal` option to `build.sh`. Remember that this will also disable Gromacs support, which can be re-enabled by adding `-DWITH_GMX=ON` _after_ `--minimal`. The same can be done for boost (`-DEXTERNAL_BOOST=ON`), fftw3 (`-DWITH_FFTW=ON`) and gsl (`-DWITH_GSL=ON`).
  
 == Additional Options ==
-It is possible to disable certain VOTCA functionality by adding the following options to the `build.sh` commandline:
+It is possible to disable certain VOTCA functionality by adding the following options to the `build.sh` commandline (see Dependencies for details):
 {{{
 -DWITH_GMX=OFF
 -DEXTERNAL_BOOST=OFF
