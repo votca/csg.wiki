@@ -1,7 +1,7 @@
 #summary How to install votca modules
 #labels Installation,Featured
 
-Some Linux distribution provide a VOTCA package, but if your distribution is not listed below, follow the instructions under _[ https://code.google.com/p/votca/wiki/Installing#From_Source From Source]_.
+Some Linux distribution provide a VOTCA package, but if your distribution is not listed below, follow the instructions under _[Installing#From_Source From Source]_.
 
 <wiki:toc max_depth="2" />
 = Fedora =
