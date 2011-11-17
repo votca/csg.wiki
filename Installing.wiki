@@ -58,7 +58,10 @@ If you don't have mercurial installed, run
 }}}
 to download the latest tarballs instead.
 
+== Minimal ==
+If you just want an installation with the *absolute minimal* of dependencies, add the `--minimal` option to `build.sh`. Remember that this will also disable Gromacs support, which can be re-enabled by adding `-DWITH_GMX=ON` _after_ `--minimal`. The same can be done for fftw and gsl.
 
+== Additional Options ==
 It is also possible to specify path manually after ./build.sh (replace paths as necessary - here just an example what to look for): 
 {{{
 -DGSL_INCLUDE_DIR=           ~/programs/gsl/include
@@ -72,6 +75,7 @@ It is also possible to specify path manually after ./build.sh (replace paths as 
 -DSQLITE_LIBRARY=            ~/programs/sqlite/lib
 }}}
 
+== Update ==
 
 To update later, it is enough to run:
 {{{
@@ -88,7 +92,7 @@ cd ${prefix}/src
 
 If installing gromacs manually (or using pre installed one) make sure it is installed as shared.
 
-= Manual =
+== Manual Install ==
 Manual download and build is *not* recommended, but it can be done.
   # Checkout the source code
 {{{
