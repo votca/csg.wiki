@@ -1,6 +1,9 @@
 #summary How to install votca modules
 #labels Installation,Featured
 
+Some Linux distribution provide a VOTCA package, but if your distribution is not listed below, follow the instructions under _[From Source https://code.google.com/p/votca/wiki/Installing#From_Source]_.
+
+<wiki:toc max_depth="2" />
 = Fedora =
 {{{
 yum install votca-csg
