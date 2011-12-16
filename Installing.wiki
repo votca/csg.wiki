@@ -26,7 +26,7 @@ layman -a science
 }}}
 
 = Debian/Ubuntu =
-It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=621874 here].
+It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=621874 here]. For now see the _[Installing#From_Source From Source]_ section.
 
 = AIX =
 AIX is the IBM operating system. For details see [compiling_AIX]
