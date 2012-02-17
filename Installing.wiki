@@ -52,6 +52,11 @@ This commands will:
  * Make the build script executable
  * Run the build script to download all votca modules using mercurial
 
+If you want to quickly build VOTCA in current directory and install it in your home just execute:
+{{{
+./build.sh --prefix ~/votca tools csg
+}}}
+
 If you don't have mercurial installed, run
 {{{
 ./build.sh --prefix ${prefix} --latest tools csg
