@@ -49,7 +49,7 @@ prefix=$HOME/votca
   -DEXPAT_INCLUDE_DIR="/opt/freeware/include" -DEXPAT_LIBRARY="/opt/freeware/lib/libexpat.a" \
   -DVOTCA_TOOLS_INCLUDE_DIR="$prefix/include" -DVOTCA_TOOLS_LIBRARY="$prefix/lib/libvotca_tools.so" \
   -DVOTCA_BOOST_INCLUDE_DIR="$prefix/include/votca" -DVOTCA_BOOST_LIBRARY="$prefix/lib/libvotca_boost.so" \
-  -DGROMACS_INCLUDE_DIR="$GMXLDLIB/../include" -DGROMACS_LIBRARY="$GMXLDLIB/libgmx_d.a;/usr/local/lib/liblapack-essl_O3_qstrict.a;/usr/lib/libm.a" \
+ -DGMX_DOUBLE=ON -DGROMACS_INCLUDE_DIR="$GMXLDLIB/../include" -DGROMACS_LIBRARY="$GMXLDLIB/libgmx_d.a;/usr/local/lib/liblapack-essl_O3_qstrict.a;/usr/lib/libm.a" \
   -DBoost_INCLUDE_DIR=/u/system/Power6/libs/boost_1.48.0/include  \
   -DWITH_SQLITE3=OFF "$@"
 }}}
