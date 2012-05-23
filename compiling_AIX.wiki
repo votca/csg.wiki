@@ -66,5 +66,10 @@ chmod 755 confmakeinst
 In this example we clean (-c) the target installation directory and compile tools and csg and afterwards.
 
 You might have to adjust your LIBPATH as follows:
-export LIBPATH=/opt/freeware/lib:$LIBPATH (bash) or
-setenv LIBPATH/opt/freeware/lib:$LIBPATH (*csh)
+{{{
+bash: export LIBPATH=/opt/freeware/lib:$LIBPATH 
+}}}
+or
+{{{
+*csh: setenv LIBPATH/opt/freeware/lib:$LIBPATH
+}}}
