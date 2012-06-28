@@ -140,7 +140,8 @@ Make sure *gsl* and *cmake* are installed on the system.
 Installing by hand: Get a copy of gsl-1.15 from http://ftp.heanet.ie/mirrors/gnu/gsl/ and extract:
 
 {{{ 
-tar -xzvf gsl-.tar.gz ./configure --enable-shared --prefix=/share/apps/gsl
+tar -xzvf gsl-.tar.gz 
+./configure --enable-shared --prefix=/share/apps/gsl
 make
 make install 
 }}} 
@@ -171,7 +172,9 @@ You will also of course need *Gromacs* and *fftw3* installed.
 Now we can install VOTCA. Get a copy of the newest VOTCA from http://www.votca.org/download, then get build.sh and make sure it is executable:
 
     {{{ 
-tar -xzvf votca.tar.gz wget http://votca.googlecode.com/hg/build.sh chmod +x build.sh 
+tar -xzvf votca.tar.gz 
+wget http://votca.googlecode.com/hg/build.sh 
+chmod +x build.sh 
 }}} 
 
 VOTCA (with all flags) should be installed like:
