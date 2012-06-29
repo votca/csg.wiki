@@ -88,7 +88,7 @@ It is also possible to specify path manually after ./build.sh (replace paths as 
 -DSQLITE_LIBRARY=            ~/programs/sqlite/lib/libsqlite3.so
 }}}
 
-*Hint*: If you have specify multiple libraries use quotes to avoid problems with the special character `;`:
+*Hint*: If you have specify multiple libraries use quotes to avoid problems with the special character `;` (which means end of command in all shells):
 {{{
 -DFFTW3_LIBRARY=             "/opt/fftw/lib/libfftw3.a;/usr/lib/libm.a"
 }}}
