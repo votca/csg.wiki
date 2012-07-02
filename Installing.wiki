@@ -150,7 +150,7 @@ make
 make install 
 }}} 
 
-Please note, we install to the folder /share/apps/ on out cluster, but it does not necessarily have to be it.
+Please note, we install to the folder /share/apps/ on our cluster, but it does not necessarily have to be it.
 
 *cmake*
 Next get a copy of cmake-2.8.8:
@@ -185,6 +185,12 @@ VOTCA (with all flags) should be installed like:
 
 {{{ 
  ./build.sh -DWITH_SQLITE3=NO -DEXTERNAL_BOOST=OFF -DGSL_INCLUDE_DIR=/share/apps/gsl/include -DGSL_LIBRARY=/share/apps/gsl/lib/libgsl.so -DGSLCBLAS_LIBRARY=/share/apps/gsl/lib/libgslcblas.so -DFFTW3_INCLUDE_DIR=/share/apps/fftw3_d/include -DFFTW3_LIBRARY=/share/apps/fftw3_d/lib/libfftw3.so -DGROMACS_INCLUDE_DIR=/share/apps/gromacs/include -DGROMACS_LIBRARY=/share/apps/gromacs/lib/libgmx.so -DGROMACS_DEP_LIBARIES="/share/apps/gsl/lib/libgslcblas.so;/share/apps/gsl/lib/libgsl.so" --prefix /share/apps/votca tools csg
+}}}
+
+Then add the VOTCA install directory to the path. Add to your .bashrc file
+{{{  
+export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/share/apps/votca/lib:/usr/lib64/openmpi/lib/
+export PATH=$PATH:/share/apps/votca/bin:share/apps/votca
 }}}
 
 Ta-da!
