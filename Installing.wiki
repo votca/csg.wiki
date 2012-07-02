@@ -184,37 +184,7 @@ chmod +x build.sh
 VOTCA (with all flags) should be installed like:
 
 {{{ 
-./build.sh -DWITH_SQLITE3=NO -DEXTERNAL_BOOST=OFF -DGSL_INCLUDE_DIR=/share/apps/gsl/include -DGSL_LIBRARY=/share/apps/gsl/lib/libgsl.so -DGSLCBLAS_LIBRARY=/share/apps/gsl/lib/libgslcblas.so -DFFTW3_INCLUDE_DIR=/share/apps/fftw3_d/include -DFFTW3_LIBRARY=/share/apps/fftw3_d/lib/libfftw3.so -DGROMACS_INCLUDE_DIR=/share/apps/gromacs/include -DGROMACS_LIBRARY=/share/apps/gromacs/lib/libgmx.so -DGROMACS_DEP_LIBARIES="/share/apps/gsl/lib/libgslcblas.so;/share/apps/gsl/lib/libgsl.so" --prefix /share/apps/votca tools csg 
+ ./build.sh -DWITH_SQLITE3=NO -DEXTERNAL_BOOST=OFF -DGSL_INCLUDE_DIR=/share/apps/gsl/include -DGSL_LIBRARY=/share/apps/gsl/lib/libgsl.so -DGSLCBLAS_LIBRARY=/share/apps/gsl/lib/libgslcblas.so -DFFTW3_INCLUDE_DIR=/share/apps/fftw3_d/include -DFFTW3_LIBRARY=/share/apps/fftw3_d/lib/libfftw3.so -DGROMACS_INCLUDE_DIR=/share/apps/gromacs/include -DGROMACS_LIBRARY=/share/apps/gromacs/lib/libgmx.so -DGROMACS_DEP_LIBARIES="/share/apps/gsl/lib/libgslcblas.so;/share/apps/gsl/lib/libgsl.so" --prefix /share/apps/votca tools csg
 }}}
 
-If you get segmentation fault so we have manually edited tools and csg install files:
-
-Move into the tools folder
-
-  {{{  
-cd tools
- }}}
-
-and edit the cmake script 
-'gedit cmake_install.cmake' by changing any reference to the path '/root/votca' to '/share/apps/votca'. Then run:
- {{{ 
-make
-make install
- }}} 
-
-The move to the csg folder and again edit the make script
-'gedit cmake_install.cmake' by changing any reference to the path '/root/votca' to '/share/apps/votca'. Then run:
- {{{ 
-make
-make install
- }}} 
- 
-
-Then add the VOTCA install directory to the path. Add to your .bashrc file 
-
-{{{ 
-export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/share/apps/votca/lib:/usr/lib64/openmpi/lib/
-export PATH=$PATH:/share/apps/votca/bin:share/apps/votca 
-}}} 
-
-Ta-Da! 
+Ta-da!
