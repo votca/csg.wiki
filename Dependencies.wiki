@@ -24,7 +24,6 @@ Dependencies:
   * [http://www.netlib.org/blas/  blas] if gsl comes without its bundled libblas version (gslcblas)
 
 Notes:
- * VOTCA tools comes with a built-in replacement for boost in case your system does not provide it, enable it by added ``-DEXTERNAL_BOOST=NO`` to the build options. *NOT* recommended for security reasons. 
  * You can compile VOTCA tools without gsl (add ``-DWITH_GSL=NO``), but this will lead to *reduced functionality*, i.e. csg_resample does *NOT* support cubic splines and csg_fmatch from VOTCA csg will *NOT* work at all.
  * You can compile VOTCA tools without fftw3 (add ``-DWITH_FFTW=NO``), but this will lead to *reduced functionality*, i.e. csg_boltzmann from VOTCA csg will not be able to calculate correlations. 
  * sqlite3 is only needed for the charge transport modules, it can be disabled by adding ``-DWITH_SQLITE3=NO``
