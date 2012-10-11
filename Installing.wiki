@@ -30,7 +30,7 @@ It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.
 
 For now, install some packages (tested on 12.04)
 {{{
-sudo apt-get install gromacs gromacs-dev libfftw3-3 libfftw3-dev gsl-bin libgsl0-dev libboost1.48-dev libboost-program-options1.48-dev
+sudo apt-get install gromacs gromacs-dev build-essential libfftw3-3 libfftw3-dev gsl-bin libgsl0-dev libboost1.48-dev libboost-program-options1.48-dev
 }}}
 and follow the _[Installing#From_Source From Source]_ section.
 
