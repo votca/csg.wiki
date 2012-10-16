@@ -106,7 +106,11 @@ cd ${prefix}/src
 }}}
 
 == Development Version ==
-You can build the recent development version by adding the `--dev` option to `build.sh`.
+You can build the recent development version by adding the `--dev` option to `build.sh`:
+{{{
+./build.sh --prefix ${prefix} --dev tools csg
+}}}
+
 
 == Gromacs ==
 `build.sh` can also build and install [http://www.gromacs.org gromacs] for you
