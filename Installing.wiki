@@ -124,7 +124,7 @@ If installing gromacs manually (or using pre installed one) make sure it is inst
 Manual download and build is *not* recommended, but it can be done.
   # Checkout the source code
 {{{
-hg clone https://tools.votca.googlecode.com/hg/ tools
+hg clone https://code.google.com/p/votca.tools/ tools
 }}}
   # Configure the source
 {{{

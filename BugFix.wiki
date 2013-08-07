@@ -30,7 +30,7 @@ From time to time there are bugs in the stable release. These possible also need
 If you have not done it already, checkout the source and go there:
 
 {{{
-hg clone  https://csg.votca.googlecode.com/hg/ csg
+hg clone  https://code.google.com/p/votca.csg/ csg
 cd csg
 }}}
 

@@ -7,8 +7,8 @@ The build system of the manual is bit complicated, feel free to improve it.
 = Building the manual =
 Install LaTeX and the TikZ package, first. Then you can do:
 {{{
-hg clone https://manual.votca.googlecode.com/hg/ manual
-cd manual
+hg clone https://code.google.com/p/votca.csg-manual/ csg-manual
+cd csg-manual
 source /path/to/votca/bin/VOTCARC.bash
 make
 }}}
@@ -16,8 +16,8 @@ make
 = Contributing a change =
 If you have not done it already, checkout the manual and go there:
 {{{
-hg clone  https://manual.votca.googlecode.com/hg/ manual
-cd manual
+hg clone  https://code.google.com/p/votca.manual/ csg-manual
+cd csg-manual
 }}}
 Change the important **tex** files and have a look at your changes with `hg diff`.
 

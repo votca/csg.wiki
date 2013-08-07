@@ -16,6 +16,6 @@ ln -s buildutil/build.sh build
 Alternatively one can checkout VOTCA Tools and CSG by hand using Mercurial
 
 {{{
-hg clone https://tools.votca.googlecode.com/hg/ tools
-hg clone https://csg.votca.googlecode.com/hg/ csg
+hg clone https://code.google.com/p/votca.tools/ tools
+hg clone https://code.google.com/p/votca.csg/ csg
 }}}
