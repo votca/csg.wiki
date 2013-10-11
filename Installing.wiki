@@ -25,6 +25,12 @@ The most recent ebuilds can be found in the science overlay, which can be added 
 layman -a science
 }}}
 
+= Arch =
+Activate the [https://aur.archlinux.org Arch User Repository] and install it:
+{{{
+pacman votca-csg
+}}}
+
 = Debian/Ubuntu =
 It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=621874 here] and [https://bugs.launchpad.net/ubuntu/+bug/913946 here].
 
