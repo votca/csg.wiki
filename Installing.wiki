@@ -34,7 +34,7 @@ It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.
 
 For now, you can install VOTCA from our [https://launchpad.net/~ottxor/+archive/votca PPA]:
 {{{
-sudo add-apt-repository ppa:ottxor/votca
+sudo add-apt-repository ppa:votca/ppa
 sudo apt-get update
 sudo apt-get install votca-csg
 }}}
