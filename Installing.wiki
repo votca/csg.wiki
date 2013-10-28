@@ -32,11 +32,13 @@ https://aur.archlinux.org/packages/votca-csg/
 = Debian/Ubuntu =
 It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=621874 here] and [https://bugs.launchpad.net/ubuntu/+bug/913946 here].
 
-For now, install some packages (tested on 12.04)
+For now, you can install VOTCA from our [https://launchpad.net/~ottxor/+archive/votca PPA]:
 {{{
-sudo apt-get install gromacs gromacs-dev cmake build-essential libfftw3-3 libfftw3-dev gsl-bin libgsl0-dev libboost-dev libboost-program-options-dev
+sudo add-apt-repository ppa:ottxor/votca
+sudo apt-get update
+sudo apt-get install votca-csg
 }}}
-and follow the _[Installing#From_Source From Source]_ section.
+or install it from source following the _[Installing#From_Source From Source]_ section.
 
 = AIX =
 AIX is the IBM operating system. For details see [compiling_AIX]
