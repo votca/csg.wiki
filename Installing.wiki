@@ -32,7 +32,7 @@ https://aur.archlinux.org/packages/votca-csg/
 = Debian/Ubuntu =
 It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=621874 here] and [https://bugs.launchpad.net/ubuntu/+bug/913946 here].
 
-For now, you can install VOTCA from our [https://launchpad.net/~ottxor/+archive/votca PPA]:
+For now, you can install VOTCA from our [https://launchpad.net/~votca/+archive/ppa PPA]:
 {{{
 sudo add-apt-repository ppa:votca/ppa
 sudo apt-get update
