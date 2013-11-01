@@ -10,7 +10,7 @@ yum install votca-csg
 }}}
 in some cases you will have to add the `--enablerepo=updates-testing` option.
 
-=== !OpenSuse ===
+= !OpenSuse =
 Activate [http://en.opensuse.org/Education_repositories Opensuse's education repository] and just install it:
 {{{
 zypper install votca-csg
