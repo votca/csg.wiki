@@ -126,6 +126,12 @@ You can build the recent development version by adding the `--dev` option to `bu
 
 If installing gromacs manually (or using pre installed one) make sure it is installed as shared.
 
+To build against a double precision version of gromacs (libgmx_d) add
+`-DGMX_DOUBLE=ON` to `build.sh`:
+{{{
+./build.sh --prefix ${prefix} -DGMX_DOUBLE=ON tools csg
+}}}
+
 == Manual Install ==
 Manual download and build is *not* recommended, but it can be done.
   # Checkout the source code
