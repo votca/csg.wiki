@@ -180,14 +180,14 @@ Next get a copy of cmake-2.8.8:
 wget http://www.cmake.org/files/v2.8/cmake-2.8.8.tar.gz 
 tar -xvf cmake-2.8.8.tar.gz 
 cd cmake-2.8.8 
-./configure --prefix=/share/apps/.cmake 
+./configure --prefix=/share/apps/cmake
 make 
 make install
  }}} 
 
 Add this directory to your path in .bashrc 
 {{{
-export PATH=$PATH:/share/apps/.cmake/bin
+export PATH=$PATH:/share/apps/cmake/bin
 }}}
 
 Also you (might) need to make sure the *expat* package is installed.
