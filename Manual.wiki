@@ -5,7 +5,7 @@
 The build system of the manual is bit complicated, feel free to improve it.
 
 = Building the manual =
-Install LaTeX and the TikZ package, first. Then you can do:
+Install LaTeX and the [http://sourceforge.net/projects/pgf/ TikZ] package, first. Then you can do:
 {{{
 hg clone https://code.google.com/p/votca.csg-manual/ csg-manual
 cd csg-manual
