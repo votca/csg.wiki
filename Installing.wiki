@@ -8,7 +8,11 @@ Some Linux distribution provide a VOTCA package, but if your distribution is not
 {{{
 yum install votca-csg
 }}}
-in some cases you will have to add the `--enablerepo=updates-testing` option.
+The most recent version use:
+{{{
+yum install --enablerepo=updates-testing votca-csg
+
+}}}
 
 = !OpenSuse =
 Activate [https://build.opensuse.org/project/show/Education Opensuse's education repository] and just install it:
