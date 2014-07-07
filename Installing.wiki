@@ -29,8 +29,13 @@ layman -a science
 Votca package can be found in AUR (arch user repository):
 https://aur.archlinux.org/packages/votca-csg/
 
-= Debian/Ubuntu =
-It is on its way, follow the progress [http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=621874 here] and [https://bugs.launchpad.net/ubuntu/+bug/913946 here].
+= Debian =
+{{{
+sudo apt-get install votca-csg
+}}}
+
+= Ubuntu =
+It is on its way, follow the progress [https://bugs.launchpad.net/ubuntu/+bug/913946 here].
 
 For now, you can install VOTCA from our [https://launchpad.net/~votca/+archive/ppa PPA]:
 {{{
