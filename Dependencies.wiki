@@ -1,5 +1,5 @@
 #summary Build Dependencies of different VOTCA modules
-#labels Installation,Featured
+#labels Installation
 
 = Introduction =
 
