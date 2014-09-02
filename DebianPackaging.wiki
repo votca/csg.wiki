@@ -1,0 +1,15 @@
+#summary How to make a debian package
+
+= Prerequisite =
+
+  * Have an account with commit right to debichem on   https://alioth.debian.org/
+
+= Setup =
+
+  * `export devroot=$HOME/development`
+  * `mkdir $devroot`
+  * `sudo apt-get install svn-buildpackage`
+  * `cd $devroot`
+  * `mkdir debichem`
+  * `svn checkout svn+ssh://<USER>@svn.debian.org/svn/debichem/unstable`
+    `<USER>` is the account name of alioth
