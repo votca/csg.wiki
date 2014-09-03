@@ -18,4 +18,11 @@
 svn-override=<devroot>/$PACKAGE
 svn-override=<devroot>/$PACKAGE
 }}}
-    but replace <devroot> with the above value.
+    
+    but replace `<devroot>` with the above value.
+  * `cd unstable/votca-tools`
+  * `mkdir $devroot/votca-tools`
+
+= Update =
+  * `cd ${devroot}/debichem/unstable/votca-tools`
+  * `uscan --destdir $devroot`
