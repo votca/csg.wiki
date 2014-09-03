@@ -20,9 +20,11 @@ svn-override=<devroot>/$PACKAGE
 }}}
     
     but replace `<devroot>` with the above value.
-  * `cd unstable/votca-tools`
+  * export DEBEMAIL=junghans@votca.org
   * `mkdir $devroot/votca-tools`
 
 = Update =
   * `cd ${devroot}/debichem/unstable/votca-tools`
   * `uscan --destdir $devroot`
+  * drop patches
+  * `dch -v VERSION`
