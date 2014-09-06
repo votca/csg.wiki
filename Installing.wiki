@@ -39,15 +39,10 @@ sudo apt-get install votca-csg
 }}}
 
 = Ubuntu =
-It is on its way, follow the progress [https://bugs.launchpad.net/ubuntu/+bug/913946 here].
-
-For now, you can install VOTCA from our [https://launchpad.net/~votca/+archive/ppa PPA]:
+Votca is part of the universe repository. After activating it, just run:
 {{{
-sudo add-apt-repository ppa:votca/ppa
-sudo apt-get update
 sudo apt-get install votca-csg
 }}}
-or install it from source following the _[Installing#From_Source From Source]_ section.
 
 = AIX =
 AIX is the IBM operating system. For details see [compiling_AIX]
