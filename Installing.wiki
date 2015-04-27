@@ -47,6 +47,10 @@ sudo apt-get install votca-csg
 = AIX =
 AIX is the IBM operating system. For details see [compiling_AIX]
 
+= OSX =
+OSX is the operating system running on Apple's machines. For details see [CompilingOSX]
+
+
 = From Source =
 Check the [http://code.google.com/p/votca/wiki/Dependencies dependencies] first. Do *NOT* download anything yourself, this done by `build.sh` below.
 
