@@ -6,7 +6,7 @@
 A bug fix is a change, which corrects for something, but do *not* add new features.
 
 = Fixes in the stable release =
-From time to time there are bugs in the stable release. These possible also needed to be added to the development (default) brnach as well
+From time to time there are bugs in the stable release. These possible also needed to be added to the development (default) branch as well
 
 = How to =
 
@@ -26,6 +26,12 @@ From time to time there are bugs in the stable release. These possible also need
 
 
 = Contribute a bug fix =
+
+Make sure your username is corrent in `~/.hgrc`, by looking for a lines like:
+{{{
+[ui]
+username = Firstname Lastname <abc@def.org>
+}}}
 
 If you have not done it already, checkout the source and go there:
 
