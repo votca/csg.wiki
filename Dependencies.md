@@ -1,6 +1,6 @@
 # Introduction #
 
-VOTCA is spitted into different modules, see RepositoryStructure
+VOTCA is spitted into different modules, see [[RepositoryStructure]]
 
 # Dependencies #
 To compile VOTCA modules, you need the header files of all packages below, i.e. the **-dev** packages on Debian/Ubuntu or the **-devel** packages on OpenSuse/Fedora.
@@ -32,7 +32,7 @@ Notes:
 VOTCA CSG the VOTCA coarse-graining engine incl. the iterative framework.
 Dependencies:
   * VOTCA Tools (see above)
-  * libgmx from the [GroMaCS](http://www.gromacs.org) Package (Version >= 4.0.7, but 4.5 recommended, optional, can be installed by [build.sh](Installing#Gromacs.md))
+  * libgmx from the [GroMaCS](http://www.gromacs.org) Package (Version >= 4.0.7, but 4.5 recommended, optional, can be installed by [[build.sh|Installing#gromacs]]
   * [pkg-config](http://pkg-config.freedesktop.org) (or specify everything _by hand_)
 
 Notes:
