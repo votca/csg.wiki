@@ -45,7 +45,7 @@ Then edit you ~/.bash\_profile and add the following line at the end of the file
 export BOOST_ROOT=/usr/local/boost
 ```
 
-Now we are almost done with prerequisites. In order to use build.sh script for automatic download and compilation we need, however, either Mercurial (http://mercurial.selenic.com/downloads) or wget tool to be installed. We highly recommend the former, since you don’t need to mess with openssl and other libs required for the later one.
+Now we are almost done with prerequisites. In order to use build.sh script for automatic download and compilation we need, however, either [git](https://git-scm.com/) or wget tool to be installed. We highly recommend the former, since you don’t need to mess with openssl and other libs required for the later one.
 
 At this point we can start building VOTCA with minimal dependicies:
 
@@ -53,7 +53,7 @@ At this point we can start building VOTCA with minimal dependicies:
 prefix=WHERE/TO/INSTALL/VOTCA
 mkdir -p ${prefix}/src
 cd ${prefix}/src
-curl -O http://votca.googlecode.com/hg/build.sh
+curl -O https://raw.githubusercontent.com/votca/buildutil/master/build.sh
 chmod +x build.sh
 ./build.sh --prefix ${prefix} —minimal -DWITH_FFTW=ON -DWITH_GSL=ON -DGSL_INCLUDE_DIR=/usr/local/gsl/include -DGSL_LIBRARY=/usr/local/gsl/lib/libgsl.dylib -DCBLAS_LIBRARY=/usr/local/gsl/lib/libgslcblas.dylib -DFFTW3_INCLUDE_DIR=/usr/local/fftw/include -DFFTW3_LIBRARY=/usr/local/fftw/lib/libfftw3.dylib tools csg
 ```
