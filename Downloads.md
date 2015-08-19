@@ -1,6 +1,3 @@
-#summary Replacement for Downloads Tab
-#labels Featured
-
 Downloads can be found here:
 
 http://downloads.votca.googlecode.com/hg/

@@ -1,22 +1,19 @@
-#summary guidelines to compile under AIX
-#labels Installation
-
 Here are some guidelines to compile under AIX
 
-== Getting buildutil ==
+## Getting buildutil ##
 
 Getting the buildutil from hg
-{{{
+```
 cd $HOME
 mkdir -p votca/src
 cd votca/src
 hg clone https://code.google.com/p/votca/ buildutil
 ln -s buildutil/build.sh build
-}}}
+```
 
-== Create confmakeinst ==
+## Create confmakeinst ##
 Now we create a script called `confmakeinst`, which sets some AIX specific variables and builds votca
-{{{
+```
 #! /bin/sh -e
 
 export CC="xlc_r -q64"
@@ -53,23 +50,23 @@ prefix=$HOME/votca
   -DGMX_DOUBLE=ON -DGROMACS_INCLUDE_DIR="$GMXLDLIB/../include" -DGROMACS_LIBRARY="$GMXLDLIB/libgmx_d.a;/usr/local/lib/liblapack-essl_O3_qstrict.a;/usr/lib/libm.a" \
   -DBoost_INCLUDE_DIR=/u/system/Power6/libs/boost_1.48.0/include  \
   -DWITH_SQLITE3=OFF "$@"
-}}}
+```
 
 In most cases you will have to change the `XXX_INCLUDE_DIR` and `XXX_LIBRARY` defines in the build command line, please refer to your supercomputer documentation.
 
-== Do it ==
+## Do it ##
 Everything is ready to compile:
-{{{
+```
 chmod 755 confmakeinst
 ./confmakeinst -c tools csg
-}}}
+```
 In this example we clean (-c) the target installation directory and compile tools and csg and afterwards.
 
 You might have to adjust your LIBPATH as follows:
-{{{
+```
 bash: export LIBPATH=/opt/freeware/lib:$LIBPATH 
-}}}
+```
 or
-{{{
+```
 *csh: setenv LIBPATH/opt/freeware/lib:$LIBPATH
-}}}
+```

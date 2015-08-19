@@ -1,10 +1,8 @@
-#summary How to make a debian package
-
-= Prerequisite =
+# Prerequisite #
 
   * Have an account with commit right to debichem on   https://alioth.debian.org/
 
-= Setup =
+# Setup #
 
   * `export devroot=$HOME/development`
   * `mkdir $devroot`
@@ -12,18 +10,19 @@
   * `cd $devroot`
   * `mkdir debichem`
   * `svn checkout svn+ssh://<USER>@svn.debian.org/svn/debichem/unstable`
-    `<USER>` is the account name of alioth, usually something like `XXX-guest`
+> > `<USER>` is the account name of alioth, usually something like `XXX-guest`
   * Create `~/.svn-buildpackage.conf` with content:
-{{{
+```
 svn-override=<devroot>/$PACKAGE
 svn-override=<devroot>/$PACKAGE
-}}}
-    
-    but replace `<devroot>` with the above value.
+```
+
+
+> but replace `<devroot>` with the above value.
   * export DEBEMAIL=junghans@votca.org
   * `mkdir $devroot/votca-tools`
 
-= Update =
+# Update #
   * `cd ${devroot}/debichem/unstable/votca-tools`
   * `uscan --destdir $devroot`
   * drop patches
