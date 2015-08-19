@@ -2,12 +2,12 @@ Here are some guidelines to compile under AIX
 
 ## Getting buildutil ##
 
-Getting the buildutil from hg
+Getting the buildutil from git
 ```
 cd $HOME
 mkdir -p votca/src
 cd votca/src
-hg clone https://code.google.com/p/votca/ buildutil
+git clone https://github.com/votca/buildutil.git buildutil
 ln -s buildutil/build.sh build
 ```
 
