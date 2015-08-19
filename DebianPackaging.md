@@ -9,8 +9,7 @@
   * `sudo apt-get install svn-buildpackage`
   * `cd $devroot`
   * `mkdir debichem`
-  * `svn checkout svn+ssh://<USER>@svn.debian.org/svn/debichem/unstable`
-> > `<USER>` is the account name of alioth, usually something like `XXX-guest`
+  * `svn checkout svn+ssh://<USER>@svn.debian.org/svn/debichem/unstable` with `<USER>` being the account name of alioth, usually something like `XXX-guest`
   * Create `~/.svn-buildpackage.conf` with content:
 ```
 svn-override=<devroot>/$PACKAGE
@@ -19,7 +18,7 @@ svn-override=<devroot>/$PACKAGE
 
 
 > but replace `<devroot>` with the above value.
-  * export DEBEMAIL=junghans@votca.org
+  * export DEBEMAIL=abc@def.org
   * `mkdir $devroot/votca-tools`
 
 # Update #
