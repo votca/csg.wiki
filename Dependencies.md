@@ -19,7 +19,7 @@ Dependencies:
   * [pkg-config](http://pkg-config.freedesktop.org) (or specify everything _by hand_)
   * [gsl](http://www.gnu.org/software/gsl)
   * [blas](http://www.netlib.org/blas/) if gsl comes without its bundled libblas version (gslcblas)
-  * [mercurial](http://mercurial.selenic.com/) if you to build the development version
+  * [git](https://git-scm.com/) if you to build the development version
 
 Notes:
   * You can compile VOTCA tools without gsl (add ```-DWITH_GSL=NO```), but this will lead to **reduced functionality**, i.e. csg\_resample does **NOT** support cubic splines and csg\_fmatch from VOTCA csg will **NOT** work at all.
