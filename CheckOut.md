@@ -3,16 +3,16 @@
 We recommend to use the Buildutil, which is located in the default repository
 
 ```
-hg clone https://votca.googlecode.com/hg/ buildutil
+git clone https://github.com/votca/buildutil.git buildutil
 ln -s buildutil/build.sh build
 ./build tools csg
 ```
 
 # Alternative Way #
 
-Alternatively one can checkout VOTCA Tools and CSG by hand using Mercurial
+Alternatively one can checkout VOTCA Tools and CSG by hand using git
 
 ```
-hg clone https://code.google.com/p/votca.tools/ tools
-hg clone https://code.google.com/p/votca.csg/ csg
+git clone https://github.com/votca/tools.git tools
+git clone https://github.com/votca/csg.git csg
 ```
