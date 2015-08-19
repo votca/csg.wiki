@@ -2,47 +2,53 @@
 A bug fix is a change, which corrects for something, but do **not** add new features.
 
 # Fixes in the stable release #
-From time to time there are bugs in the stable release. These possible also needed to be added to the development (default) branch as well
+From time to time there are bugs in the stable release. These possible also needed to be added to the development (`master`) branch as well
 
 # How to #
 
-  * Checkout the stable branch (if bug exist in the stable release as well): `hg update stable`
+  * Checkout the stable branch (if bug exist in the stable release as well): `git checkout stable`
   * Fix the bug
-    * Possibly a user has exported a changeset, so import it: `hg import file`
+    * Possibly a user has exported a changeset, so import it: `git am file`
     * Possibly a user send a patch, so apply it: `patch -p1 <file.patch`
-  * Commit the change: `hg commit -m "bla bla (fixed issue #XXX)`. The string 'fixed issue #XXX` will prompt googlecode to close the issue with number XXX.
+  * Commit the change: `git commit -m "bla bla (fix #XXX)`. The string 'fix #XXX` will prompt github to close the issue with number XXX.
   * Merge it into the default branch
-    * `hg update default`
-    * `hg merge stable`
+    * `git checkout master`
+    * `git merge stable`
     * Possibly fix conflicts
       * `edit file`
-      * `hg resolve -m file`
-    * `hg commit -m "merge with stable"`
-    * `hg push`
+      * `git add file`
+    * `git commit -m "merge with stable"`
+    * `git push`
 
 
 # Contribute a bug fix #
 
-Make sure your username is corrent in `~/.hgrc`, by looking for a lines like:
+Make sure your username and email is correct for committing, check the output of:
 ```
-[ui]
-username = Firstname Lastname <abc@def.org>
+git config user.name
+git config user.email
+```
+To change it use
+```
+git config user.name "First Last"
+git config user.email "abc@def.org"
 ```
 
 If you have not done it already, checkout the source and go there:
 
 ```
-hg clone  https://code.google.com/p/votca.csg/ csg
+git clone https://github.com/votca/csg.git csg
 cd csg
 ```
 
-Fix the bug and have a look at your changes with `hg diff`.
+Fix the bug and have a look at your changes with `git diff`.
 
 Commit your change and create a patch out of it:
 
 ```
-hg commit
-hg export -r -1 -o mychanges.patch
+git add -u
+git commit
+git format-patch HEAD^
 ```
 
-Send mychanges.patch to devs@votca.org
+Send the patch to devs@votca.org
