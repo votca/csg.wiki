@@ -1,4 +1,4 @@
-Some Linux distribution provide a VOTCA package, but if your distribution is not listed below, follow the instructions under the _[From Source](Installing#From_Source.md)_ section.
+Some Linux distribution provide a VOTCA package, but if your distribution is not listed below, follow the instructions under the [[From Source|Installing#from-source]] section.
 
 
 # Fedora #
@@ -42,21 +42,21 @@ sudo apt-get install votca-csg
 ```
 
 # AIX #
-AIX is the IBM operating system. For details see [compiling\_AIX](compiling_AIX.md)
+AIX is the IBM operating system. For details see [[compiling_AIX]]
 
 # OSX #
-OSX is the operating system running on Apple's machines. For details see [CompilingOSX](CompilingOSX.md)
+OSX is the operating system running on Apple's machines. For details see [[CompilingOSX]]
 
 
 # From Source #
-Check the [dependencies](http://code.google.com/p/votca/wiki/Dependencies) first. Do **NOT** download anything yourself, this done by `build.sh` below.
+Check the [[dependencies|Dependencies]] first. Do **NOT** download anything yourself, this done by `build.sh` below.
 
 When installing for the first time, run the following commands in bash:
 ```
 prefix=WHERE/TO/INSTALL/VOTCA
 mkdir -p ${prefix}/src
 cd ${prefix}/src
-wget http://votca.googlecode.com/hg/build.sh
+wget https://raw.githubusercontent.com/votca/buildutil/master/build.sh
 chmod +x build.sh
 ./build.sh --prefix ${prefix} tools csg
 ```
@@ -67,14 +67,14 @@ This commands will:
   * Go there
   * Download our build script
   * Make the build script executable
-  * Run the build script to download all votca modules using mercurial
+  * Run the build script to download all votca modules using git
 
 If you want to quickly build VOTCA in current directory and install it in your home just execute:
 ```
 ./build.sh --prefix ~/votca tools csg
 ```
 
-If you don't have mercurial installed, run
+If you don't have git installed, run
 ```
 ./build.sh --prefix ${prefix} --latest tools csg
 ```
@@ -84,7 +84,7 @@ to download the latest tarballs instead.
 If you just want an installation with the **absolute minimum** of dependencies, add the `--minimal` option to `build.sh`. Remember that this will also disable Gromacs support, which can be re-enabled by adding `-DWITH_GMX=ON` _after_ `--minimal`. The same can be done for fftw3 (`-DWITH_FFTW=ON`) and gsl (`-DWITH_GSL=ON`).
 
 ## Additional Options ##
-It is possible to disable certain VOTCA functionality by adding the following options to the `build.sh` commandline (see [Dependencies](Dependencies.md) for details):
+It is possible to disable certain VOTCA functionality by adding the following options to the `build.sh` commandline (see [[Dependencies]] for details):
 ```
 -DWITH_GMX=OFF
 -DWITH_FFTW=OFF
@@ -141,7 +141,7 @@ To build against a double precision version of gromacs (libgmx\_d) add
 Manual download and build is **not** recommended, but it can be done.
   1. Checkout the source code
 ```
-hg clone https://code.google.com/p/votca.tools/ tools
+git clone https://github.com/votca/tools.git tools
 ```
   1. Configure the source
 ```
@@ -162,7 +162,7 @@ And now do the same thing for _csg_ by replacing _tools_ by _csg_ in the above c
 
 
 
-> # Installing VOTCA 1.2.2 (on Rocks 6 Cluster) #
+# Installing VOTCA 1.2.2 (on Rocks 6 Cluster) #
 
 Make sure **gsl** and **cmake** are installed on the system.
 
@@ -203,7 +203,7 @@ Now we can install VOTCA. Get a copy of the newest VOTCA from http://www.votca.o
 
 ```
 tar -xzvf votca.tar.gz 
-wget http://votca.googlecode.com/hg/build.sh 
+wget https://raw.githubusercontent.com/votca/buildutil/master/build.sh
 chmod +x build.sh 
 ```
 
