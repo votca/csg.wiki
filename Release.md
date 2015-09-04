@@ -6,9 +6,9 @@ This is a small guide on how to make a release.
 something like 1.2 -> 1.3
 
   * Check for open issues
-  * Update [changelog-csg](http://www.votca.org/development/changelog-csg) and [changelog-ctp](http://www.votca.org/development/changelog-ctp), see
+  * Update [changelog-csg](https://github.com/votca/csg/blob/master/CHANGELOG.md) and [changelog-ctp](https://github.com/votca/ctp/blob/master/CHANGELOG.md), see
 ```
-git loo -r release_1.2..master
+git log -r release_1.2..master
 ```
   * Checkout master branch: `git checkout master`
   * Merge stable into default if not already done: `git merge stable`
