@@ -55,7 +55,7 @@ mkdir -p ${prefix}/src
 cd ${prefix}/src
 curl -O https://raw.githubusercontent.com/votca/buildutil/master/build.sh
 chmod +x build.sh
-./build.sh --prefix ${prefix} —minimal -DWITH_FFTW=ON -DWITH_GSL=ON -DGSL_INCLUDE_DIR=/usr/local/gsl/include -DGSL_LIBRARY=/usr/local/gsl/lib/libgsl.dylib -DCBLAS_LIBRARY=/usr/local/gsl/lib/libgslcblas.dylib -DFFTW3_INCLUDE_DIR=/usr/local/fftw/include -DFFTW3_LIBRARY=/usr/local/fftw/lib/libfftw3.dylib tools csg
+./build.sh --prefix ${prefix} --minimal -DWITH_FFTW=ON -DWITH_GSL=ON -DGSL_INCLUDE_DIR=/usr/local/gsl/include -DGSL_LIBRARY=/usr/local/gsl/lib/libgsl.dylib -DCBLAS_LIBRARY=/usr/local/gsl/lib/libgslcblas.dylib -DFFTW3_INCLUDE_DIR=/usr/local/fftw/include -DFFTW3_LIBRARY=/usr/local/fftw/lib/libfftw3.dylib tools csg
 ```
 
 Then add the VOTCA install directory to  your ~/.bash\_profile file
