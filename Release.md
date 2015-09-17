@@ -6,14 +6,14 @@ This is a small guide on how to make a release.
 something like 1.2 -> 1.3
 
   * Check for open issues
-  * Update [changelog-csg](https://github.com/votca/csg/blob/master/CHANGELOG.md) and [changelog-ctp](https://github.com/votca/ctp/blob/master/CHANGELOG.md), see
+  * Update [changelog-csg](https://github.com/votca/csg/blob/master/CHANGELOG.md) and [changelog-ctp](https://github.com/votca/ctp/blob/master/CHANGELOG.md), see changes since last release:
 ```
-git log -r release_1.2..master
+git log --no-merges v1.2..master
 ```
   * Checkout master branch: `git checkout master`
   * Merge stable into default if not already done: `git merge stable`
   * Checkout stable branch: `git checkout stable`
-  * Merge master into stable: `hg merge master`
+  * Merge master into stable: `git merge master`
   * run testsuite
   * test build on AIX and Mac OS
   * test if manual has documentation for all xml options
@@ -27,11 +27,11 @@ git log -r release_1.2..master
   * Remove old release tag from issues
 
 # Bugfix release #
-something line 1.2 -> 1.2.1
-  * Checkout stable branch: `hg up stable`
-  * Update [changelog-csg](http://www.votca.org/development/changelog-csg) and [changelog-ctp](http://www.votca.org/development/changelog-ctp), see
+something line 1.2.1 -> 1.2.2
+  * Checkout stable branch: `git checkout stable`
+  * Update [changelog-csg](http://www.votca.org/development/changelog-csg) and [changelog-ctp](http://www.votca.org/development/changelog-ctp), see change from last release:
 ```
-git log -r release_1.2..stable
+git log --no-merges v1.2.1..stable
 ```
   * run testsuite
   * test build on AIX and Mac OS
