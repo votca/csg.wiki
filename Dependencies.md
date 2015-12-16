@@ -44,7 +44,7 @@ Other runtime dependencies used by the iterative framework:
   * awk
   * octave or matlab (for imc)
   * perl
-  * [GroMaCS](http://www.gromacs.org), [ESPResSo](http://www.espressomd.org), [LAMMPS](http://lammps.sandia.gov), [DL\_POLY](http://www.stfc.ac.uk/cse/25526.aspx) or [ESPResSo++](http://www.espresso-pp.de/) as sampling engine
+  * [GroMaCS](http://www.gromacs.org), [ESPResSo](http://www.espressomd.org), [LAMMPS](http://lammps.sandia.gov), [DL\_POLY](http://www.stfc.ac.uk/cse/25526.aspx), [ESPResSo++](http://www.espresso-pp.de/) or [HOOMD-blue](https://codeblue.umich.edu/hoomd-blue/) as sampling engine
 
 
 ## VOTCA CSG Applications ##
