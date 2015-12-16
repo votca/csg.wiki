@@ -11,7 +11,6 @@ VOTCA Tools contains the basic VOTCA classes.
 Dependencies:
   * [expat](http://expat.sourceforge.net)
   * [boost](http://www.boost.org)
-  * [boost-program-options](http://www.boost.org)
   * [fftw3](http://www.fftw.org) (_shared double precession_ build fftw with `--enable-double --enable-shared`)
   * [doxygen](http://www.doxygen.org) (optional)
   * [sqlite3](http://www.sqlite.org/) (optional)
