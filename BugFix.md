@@ -2,13 +2,13 @@
 A bug fix is a change, which corrects for something, but do **not** add new features.
 
 # Fixes in the stable release #
-From time to time there are bugs in the stable release. These possible also needed to be added to the development (`master`) branch as well
+From time to time there are bugs in the stable release. These possibly also needed to be added to the development (`master`) branch as well, this is done by merging the up.
 
 # How to #
 
   * Checkout the stable branch (if bug exist in the stable release as well): `git checkout stable`
   * Fix the bug
-    * Possibly a user has exported a changeset, so import it: `git am file`
+    * If a user has exported a changeset using `git format-patch` ([see below](#for-users-contribute-a-bug-fix)), so import it: `git am file`
     * Possibly a user send a patch, so apply it: `patch -p1 <file.patch`
   * Commit the change: `git commit -m "bla bla (fix #XXX)`. The string 'fix #XXX` will prompt github to close the issue with number XXX.
   * Merge it into the default branch
@@ -21,7 +21,7 @@ From time to time there are bugs in the stable release. These possible also need
     * `git push`
 
 
-# Contribute a bug fix #
+# *For Users*: Contribute a bug fix #
 
 Make sure your username and email is correct for committing, check the output of:
 ```
@@ -43,12 +43,25 @@ cd csg
 
 Fix the bug and have a look at your changes with `git diff`.
 
-Commit your change and create a patch out of it:
+Commit your change:
 
 ```
 git add -u
 git commit
-git format-patch HEAD^
 ```
 
-Send the patch to devs@votca.org
+
+## Pull-request using github ##
+[Fork the repository](https://help.github.com/articles/fork-a-repo/) and push your changes there:
+```
+git push https://github.com/USER/csg.git
+```
+replace `USER` by your github handle. After pushing open a [pull-request](https://help.github.com/articles/using-pull-requests/#initiating-the-pull-request).
+
+## Mail us the patch ##
+If you don't like github, export your commit:
+```
+git format-patch HEAD^
+```
+and send the patch (the `0001-` file) to devs@votca.org
+
