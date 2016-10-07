@@ -1,11 +1,21 @@
 # Installing VOTCA 1.2.4 on Mac OS X (10.8 or later) #
 
+# Prerequisites #
+
 For the installation on Mac OS X we need first to download and install Xcode Command Line tools:
 ```
 xcode-select --install
 ```
 
 Then make sure **gsl**, **fftw3** and **cmake** are installed on the system.
+
+## Using brew ##
+
+```
+brew install gsl fftw boost
+```
+
+## From source ##
 
 **gsl**: Get a copy of gsl-1.16 from http://ftp.heanet.ie/mirrors/gnu/gsl/ and extract:
 
@@ -47,7 +57,9 @@ export BOOST_ROOT=/usr/local/boost
 
 Now we are almost done with prerequisites. In order to use build.sh script for automatic download and compilation we need, however, either [git](https://git-scm.com/) or wget tool to be installed. We highly recommend the former, since you don’t need to mess with openssl and other libs required for the later one.
 
-At this point we can start building VOTCA with minimal dependicies:
+## Installing votca ##
+
+At this point we can start building VOTCA with minimal dependencies:
 
 ```
 prefix=WHERE/TO/INSTALL/VOTCA
