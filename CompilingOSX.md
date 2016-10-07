@@ -1,3 +1,5 @@
+Installing VOTCA 1.2.4 on Mac OS X (10.8 or later)
+
 # Prerequisites #
 
 For the installation on Mac OS X we need first to download and install Xcode Command Line tools:
