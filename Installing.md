@@ -1,4 +1,4 @@
-Some Linux distribution provide a VOTCA package, but if your distribution is not listed below, follow the instructions under the [[From Source|Installing#from-source]] section.
+Most Linux distributions and docker provide a VOTCA package, but if your distribution is not listed below, follow the instructions under the [[From Source|Installing#from-source]] section.
 
 # Docker #
 ```
