@@ -10,14 +10,8 @@ docker run -it votca/votca /bin/bash
 ```
 yum install votca-csg
 ```
-The most recent version use:
-```
-yum install --enablerepo=updates-testing votca-csg
-
-```
 
 # OpenSuse #
-Activate [Opensuse's education repository](https://build.opensuse.org/project/show/Education) and just install it:
 ```
 zypper install votca-csg
 ```
@@ -25,10 +19,6 @@ zypper install votca-csg
 # Gentoo #
 ```
 emerge votca-csg
-```
-The most recent ebuilds can be found in the science overlay, which can be added by:
-```
-layman -a science
 ```
 
 # Arch #
