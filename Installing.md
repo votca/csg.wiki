@@ -1,5 +1,10 @@
 Some Linux distribution provide a VOTCA package, but if your distribution is not listed below, follow the instructions under the [[From Source|Installing#from-source]] section.
 
+# Docker #
+```
+docker pull votca/votca
+docker run -it votca/votca /bin/bash
+```
 
 # Fedora #
 ```
@@ -40,6 +45,7 @@ Votca is part of the universe repository. After activating it, just run:
 ```
 sudo apt-get install votca-csg
 ```
+**Ubuntu 16.04's default shell has a bug, which let's `csg_inverse` crash, see [issue #179](https://github.com/votca/csg/issues/179) for a workaround.**
 
 # AIX #
 AIX is the IBM operating system. For details see [[compiling_AIX]]
