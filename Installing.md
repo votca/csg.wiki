@@ -48,6 +48,13 @@ source spack/share/spack/setup-env.sh
 spack install votca-csg
  ```
 
+## Development Version ##
+
+Spack can also install the latest development version from git using:
+```
+spack install votca-csg@develop ^votca-tools@develop
+```
+
 # OSX #
 OSX is the operating system running on Apple's machines. For details see [[CompilingOSX]]
 
