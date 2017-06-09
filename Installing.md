@@ -11,6 +11,13 @@ docker run -it votca/votca /bin/bash
 yum install votca-csg
 ```
 
+# CentOS 7 #
+```
+yum install epel-release
+yum update --enablerepo=epel-testing
+yum install --enablerepo=epel-testing votca-csg
+```
+
 # OpenSuse #
 ```
 zypper install votca-csg
