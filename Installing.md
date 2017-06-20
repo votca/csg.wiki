@@ -59,7 +59,7 @@ spack install votca-csg
 
 Spack can also install the latest development version from git using:
 ```
-spack install votca-csg@develop ^votca-tools@develop
+spack install votca-csg@develop
 ```
 
 # OSX #
