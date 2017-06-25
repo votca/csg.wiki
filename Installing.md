@@ -14,8 +14,8 @@ yum install votca-csg
 # CentOS 7 #
 ```
 yum install epel-release
-yum update --enablerepo=epel-testing
-yum install --enablerepo=epel-testing votca-csg
+yum update
+yum install votca-csg
 ```
 
 # OpenSuse #
