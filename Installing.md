@@ -96,7 +96,15 @@ If you don't have git installed, run
 ```
 ./build.sh --prefix ${prefix} --latest tools csg
 ```
-to download the latest tarballs instead.
+to download the latest stable tarballs instead.
+
+## Specific version ##
+
+If you need a specific version of VOTCA, run
+```
+./build.sh --prefix ${prefix} --release X.Y.Z tools csg
+```
+where `X.Y.Z` could be `1.3.1` or `1.4` etc.
 
 ## Minimal ##
 If you just want an installation with the **absolute minimum** of dependencies, add the `--minimal` option to `build.sh`. Remember that this will also disable Gromacs support, which can be re-enabled by adding `-DWITH_GMX=ON` _after_ `--minimal`. The same can be done for fftw3 (`-DWITH_FFTW=ON`) and gsl (`-DWITH_GSL=ON`).
