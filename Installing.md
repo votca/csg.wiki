@@ -23,6 +23,12 @@ yum install votca-csg
 zypper install votca-csg
 ```
 
+# SLES #
+```
+SUSEConnect -p PackageHub/12.2/x86_64
+zypper install votca-csg
+```
+
 # Gentoo #
 ```
 emerge votca-csg
