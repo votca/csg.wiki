@@ -132,8 +132,8 @@ It is also possible to specify path manually after ./build.sh (replace paths as 
 -DFFTW3_LIBRARY=             ~/programs/fftw/lib/libfftw3.so
 -DGROMACS_INCLUDE_DIR=           ~/programs/gromacs/include
 -DGROMACS_LIBRARY=               ~/programs/gromacs/lib/libgmx.so
--DSQLITE_INCLUDE_DIR=        ~/programs/sqlite/include
--DSQLITE_LIBRARY=            ~/programs/sqlite/lib/libsqlite3.so
+-DSQLITE3_INCLUDE_DIR=        ~/programs/sqlite/include
+-DSQLITE3_LIBRARY=            ~/programs/sqlite/lib/libsqlite3.so
 ```
 
 **Hint**: If you have specify multiple libraries use quotes to avoid problems with the special character `;` (which means end of command in all shells):
