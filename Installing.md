@@ -56,7 +56,7 @@ AIX is the IBM operating system. For details see [[compiling_AIX]]
 # Spack #
 [Spack](https://spack.io/) is an package manager, which allows to build VOTCA and all its dependencies:
 ```
-git clone clone https://github.com/LLNL/spack.git spack
+git clone clone https://github.com/spack/spack.git spack
 source spack/share/spack/setup-env.sh
 spack install votca-csg
  ```
